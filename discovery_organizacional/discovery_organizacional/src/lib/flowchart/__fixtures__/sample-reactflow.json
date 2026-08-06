@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "inicio",
+      "type": "start",
+      "position": { "x": 0, "y": 0 },
+      "data": {
+        "label": "Pedido recebido",
+        "source": "ai-generated"
+      }
+    },
+    {
+      "id": "validar",
+      "type": "action",
+      "position": { "x": 200, "y": 0 },
+      "data": {
+        "label": "Validar dados",
+        "source": "human"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-inicio-validar",
+      "source": "inicio",
+      "target": "validar",
+      "type": "smoothstep",
+      "data": {
+        "source": "ai-generated",
+        "kind": "default"
+      }
+    }
+  ]
+}

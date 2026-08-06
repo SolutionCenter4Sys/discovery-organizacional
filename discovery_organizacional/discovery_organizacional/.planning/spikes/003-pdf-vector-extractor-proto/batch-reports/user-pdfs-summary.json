@@ -1,0 +1,47 @@
+[
+  {
+    "file": "003 Negócios 1.pdf",
+    "textItems": 147,
+    "constructPaths": 89,
+    "shapesRect19": 2,
+    "shapesBezier": 23,
+    "lines": 64,
+    "extractedNodes": 2,
+    "extractedEdges": 2,
+    "verdict": "FAIL — capturou só cabeçalho/rodapé"
+  },
+  {
+    "file": "003 Negócios (1).pdf",
+    "textItems": 219,
+    "constructPaths": 176,
+    "shapesRect19": 13,
+    "shapesBezier": 24,
+    "lines": 139,
+    "extractedNodes": 2,
+    "extractedEdges": 1,
+    "orphansFiltered": 11,
+    "verdict": "FAIL — 11 shapes órfãos descartados; fluxo perdido"
+  },
+  {
+    "file": "004 Solution Center (1) (1).pdf",
+    "textItems": 907,
+    "constructPaths": 389,
+    "shapesRect19": 4,
+    "shapesBezier": 143,
+    "lines": 241,
+    "extractedNodes": 2,
+    "extractedEdges": 3,
+    "verdict": "FAIL — fluxo imenso (907 textos) → 2 nós"
+  },
+  {
+    "file": "009 Delivery (1).pdf",
+    "textItems": 172,
+    "constructPaths": 127,
+    "shapesRect19": 2,
+    "shapesBezier": 13,
+    "lines": 127,
+    "extractedNodes": 2,
+    "extractedEdges": 2,
+    "verdict": "FAIL — idem"
+  }
+]

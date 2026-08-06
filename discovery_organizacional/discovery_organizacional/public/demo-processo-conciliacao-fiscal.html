@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>POP – Conciliação Fiscal Mensal | Operações Fiscais</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      font-size: 11pt;
+      color: #1a1a2e;
+      background: #fff;
+      padding: 0;
+    }
+
+    /* ── Print layout ── */
+    @page { size: A4; margin: 20mm 18mm 20mm 18mm; }
+    @media print { body { padding: 0; } .no-print { display: none; } }
+
+    /* ── Screen preview ── */
+    @media screen {
+      body { background: #e8eaf0; padding: 20px; }
+      .page { background: #fff; max-width: 794px; margin: 0 auto; padding: 40px 50px; box-shadow: 0 4px 24px rgba(0,0,0,0.12); }
+    }
+
+    /* ── Header ── */
+    .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 3px solid #2563eb; padding-bottom: 16px; margin-bottom: 24px; }
+    .header-left h1 { font-size: 15pt; font-weight: 700; color: #1e3a8a; }
+    .header-left p  { font-size: 9.5pt; color: #64748b; margin-top: 4px; }
+    .doc-meta { text-align: right; font-size: 8.5pt; color: #64748b; line-height: 1.7; }
+    .doc-meta strong { color: #1a1a2e; }
+
+    /* ── Section ── */
+    h2 { font-size: 10.5pt; font-weight: 700; color: #1e3a8a; text-transform: uppercase; letter-spacing: 0.05em; margin: 22px 0 10px; border-left: 4px solid #2563eb; padding-left: 8px; }
+
+    /* ── Info grid ── */
+    .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; background: #f1f5f9; border-radius: 8px; padding: 14px 18px; font-size: 10pt; }
+    .info-grid .label { font-weight: 600; color: #475569; font-size: 8.5pt; text-transform: uppercase; letter-spacing: 0.04em; }
+    .info-grid .value { color: #1a1a2e; }
+
+    /* ── Table ── */
+    table { width: 100%; border-collapse: collapse; font-size: 9.5pt; margin-top: 8px; }
+    th { background: #1e3a8a; color: #fff; font-weight: 600; text-align: left; padding: 8px 10px; font-size: 8.5pt; }
+    td { padding: 7px 10px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    tr:nth-child(even) td { background: #f8fafc; }
+    tr:last-child td { border-bottom: none; }
+    .step-num { font-weight: 700; color: #2563eb; text-align: center; width: 36px; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 8pt; font-weight: 600; }
+    .badge-manual   { background: #fee2e2; color: #b91c1c; }
+    .badge-sistema  { background: #dbeafe; color: #1e40af; }
+    .badge-hibrido  { background: #fef9c3; color: #92400e; }
+
+    /* ── KPIs ── */
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 8px; }
+    .kpi  { background: #f1f5f9; border-radius: 8px; padding: 12px 14px; }
+    .kpi .num { font-size: 18pt; font-weight: 700; color: #1e3a8a; }
+    .kpi .desc { font-size: 8pt; color: #64748b; margin-top: 2px; }
+
+    /* ── Pain points ── */
+    .pain-list { margin-top: 6px; padding-left: 18px; }
+    .pain-list li { margin-bottom: 5px; font-size: 10pt; }
+    .pain-list li::marker { color: #ef4444; }
+
+    /* ── Systems ── */
+    .sys-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .sys-tag  { background: #dbeafe; color: #1e40af; border-radius: 6px; padding: 4px 12px; font-size: 9pt; font-weight: 500; }
+
+    /* ── Footer ── */
+    .footer { margin-top: 32px; border-top: 1px solid #e2e8f0; padding-top: 12px; display: flex; justify-content: space-between; font-size: 8pt; color: #94a3b8; }
+
+    /* ── Print button ── */
+    .print-bar { position: fixed; bottom: 24px; right: 24px; z-index: 100; }
+    .print-btn { background: #2563eb; color: #fff; border: none; border-radius: 10px; padding: 12px 22px; font-size: 11pt; font-weight: 600; cursor: pointer; box-shadow: 0 4px 16px rgba(37,99,235,0.4); }
+    .print-btn:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ── CABEÇALHO ── -->
+  <div class="header">
+    <div class="header-left">
+      <h1>POP – Procedimento Operacional Padrão</h1>
+      <p>Conciliação Fiscal e Apuração de Impostos Mensais</p>
+    </div>
+    <div class="doc-meta">
+      <div><strong>Código:</strong> POP-FIS-012</div>
+      <div><strong>Versão:</strong> 2.1</div>
+      <div><strong>Emissão:</strong> 10/03/2024</div>
+      <div><strong>Revisão:</strong> 10/03/2025</div>
+      <div><strong>Aprovação:</strong> Gerência Fiscal</div>
+    </div>
+  </div>
+
+  <!-- ── IDENTIFICAÇÃO ── -->
+  <h2>1. Identificação do Processo</h2>
+  <div class="info-grid">
+    <div>
+      <div class="label">Área</div>
+      <div class="value">Fiscal / Tributário</div>
+    </div>
+    <div>
+      <div class="label">Sub-área</div>
+      <div class="value">Apuração de Impostos</div>
+    </div>
+    <div>
+      <div class="label">Responsável pelo processo</div>
+      <div class="value">Fernanda Oliveira — Analista Fiscal Sênior</div>
+    </div>
+    <div>
+      <div class="label">Gestor responsável</div>
+      <div class="value">Ricardo Mendes — Gerente de Tributos</div>
+    </div>
+    <div>
+      <div class="label">E-mail responsável</div>
+      <div class="value">fernanda.oliveira@cliente.com.br</div>
+    </div>
+    <div>
+      <div class="label">Periodicidade</div>
+      <div class="value">Mensal — sempre entre os dias 1 e 5 do mês subsequente</div>
+    </div>
+  </div>
+
+  <!-- ── OBJETIVO ── -->
+  <h2>2. Objetivo e Escopo</h2>
+  <p>
+    Este procedimento descreve as etapas para conciliação dos registros fiscais emitidos no mês
+    (NF-e, NFS-e e CT-e) com os livros fiscais do SPED e posterior apuração do ICMS, PIS e COFINS.
+    O processo garante conformidade tributária e subsidia a entrega da EFD-Contribuições e EFD-ICMS/IPI
+    dentro do prazo legal.
+  </p>
+  <p style="margin-top:8px;">
+    <strong>Escopo:</strong> Aplica-se a todas as filiais da empresa. Exclui apuração de IRPJ/CSLL
+    (tratado no POP-FIS-018).
+  </p>
+
+  <!-- ── VOLUME E FREQUÊNCIA ── -->
+  <h2>3. Volumetria e SLA</h2>
+  <div class="kpis">
+    <div class="kpi">
+      <div class="num">3</div>
+      <div class="desc">Analistas envolvidos no processo</div>
+    </div>
+    <div class="kpi">
+      <div class="num">~2.400</div>
+      <div class="desc">Documentos fiscais conciliados por mês</div>
+    </div>
+    <div class="kpi">
+      <div class="num">12 h</div>
+      <div class="desc">Tempo total médio por ciclo mensal</div>
+    </div>
+    <div class="kpi">
+      <div class="num">Dia 5</div>
+      <div class="desc">Prazo limite de entrega (SLA legal)</div>
+    </div>
+  </div>
+  <p style="margin-top:12px; font-size:9.5pt; color:#475569;">
+    <strong>Observação:</strong> O processo ocorre <strong>1 vez por mês</strong>, durante os 5 primeiros dias úteis.
+    Cada documento fiscal demora em média <strong>3 minutos</strong> para ser conciliado manualmente.
+    Não há sazonalidade relevante — execução uniforme ao longo do ano.
+  </p>
+
+  <!-- ── SISTEMAS ── -->
+  <h2>4. Sistemas Utilizados</h2>
+  <div class="sys-grid">
+    <span class="sys-tag">SAP FI (ERP principal)</span>
+    <span class="sys-tag">SPED Fiscal (SERPRO)</span>
+    <span class="sys-tag">Portal SEFAZ-SP</span>
+    <span class="sys-tag">Microsoft Excel</span>
+    <span class="sys-tag">Outlook (e-mail)</span>
+    <span class="sys-tag">SharePoint</span>
+  </div>
+  <p style="margin-top:10px; font-size:9.5pt; color:#475569;">
+    Os sistemas SAP FI e SPED são estáveis, com disponibilidade &gt; 99% nos últimos 12 meses.
+    O Portal SEFAZ-SP apresenta instabilidades esporádicas mas o processo continua manualmente nesse caso.
+    Todos os acessos são via usuário/senha individual.
+  </p>
+
+  <!-- ── ENTRADAS E SAÍDAS ── -->
+  <h2>5. Entradas e Saídas</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:50%">Entradas (Inputs)</th>
+        <th style="width:50%">Saídas (Outputs)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Relatório de NF-e emitidas — exportado do SAP FI em XLSX</td>
+        <td>Planilha de conciliação validada (XLSX padronizado)</td>
+      </tr>
+      <tr>
+        <td>Arquivo SPED EFD-ICMS/IPI gerado pelo SERPRO</td>
+        <td>EFD-Contribuições assinada e transmitida ao SPED</td>
+      </tr>
+      <tr>
+        <td>Planilha de NFS-e (serviços) enviada por e-mail pelas filiais</td>
+        <td>DARF de PIS/COFINS e DARE de ICMS para pagamento</td>
+      </tr>
+      <tr>
+        <td>CT-e de entrada do mês (exportado do portal SEFAZ)</td>
+        <td>Relatório de divergências encaminhado ao Jurídico (quando houver)</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="margin-top:8px; font-size:9.5pt; color:#475569;">
+    <strong>Formato de entrada:</strong> Dados predominantemente estruturados (XLSX, CSV e TXT do SPED). 
+    As planilhas de NFS-e enviadas pelas filiais seguem layout padronizado desde jan/2023.
+    <strong>Formato de saída:</strong> Arquivos XLSX e TXT padronizados depositados em pasta do SharePoint.
+  </p>
+
+  <!-- ── ETAPAS ── -->
+  <h2>6. Descrição das Etapas</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:5%; text-align:center">#</th>
+        <th style="width:32%">Etapa</th>
+        <th style="width:25%">Responsável / Sistema</th>
+        <th style="width:18%">Tipo</th>
+        <th style="width:20%">Tempo médio</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="step-num">1</td>
+        <td>Exportar relatório de NF-e emitidas do SAP FI (transação J1BNFE) em formato XLSX</td>
+        <td>Analista Fiscal / SAP FI</td>
+        <td><span class="badge badge-manual">Manual</span></td>
+        <td>15 min</td>
+      </tr>
+      <tr>
+        <td class="step-num">2</td>
+        <td>Baixar arquivo SPED do mês no portal SERPRO e importar no Excel de conciliação</td>
+        <td>Analista Fiscal / SPED + Excel</td>
+        <td><span class="badge badge-manual">Manual</span></td>
+        <td>20 min</td>
+      </tr>
+      <tr>
+        <td class="step-num">3</td>
+        <td>Consolidar planilhas de NFS-e recebidas por e-mail das 4 filiais em planilha única</td>
+        <td>Analista Fiscal / Outlook + Excel</td>
+        <td><span class="badge badge-manual">Manual</span></td>
+        <td>40 min</td>
+      </tr>
+      <tr>
+        <td class="step-num">4</td>
+        <td>Executar macro de cruzamento de NF-e x SPED para identificar divergências de valor/CFOP</td>
+        <td>Analista Fiscal / Excel (macro VBA)</td>
+        <td><span class="badge badge-hibrido">Híbrido</span></td>
+        <td>10 min</td>
+      </tr>
+      <tr>
+        <td class="step-num">5</td>
+        <td>Analisar e corrigir divergências: consulta ao SAP FI para ajuste de CFOP ou valor</td>
+        <td>Analista Fiscal / SAP FI</td>
+        <td><span class="badge badge-manual">Manual</span></td>
+        <td>2–4 h (variável)</td>
+      </tr>
+      <tr>
+        <td class="step-num">6</td>
+        <td>Calcular apuração de PIS/COFINS (créditos – débitos) na planilha de apuração</td>
+        <td>Analista Fiscal / Excel</td>
+        <td><span class="badge badge-manual">Manual</span></td>
+        <td>45 min</td>
+      </tr>
+      <tr>
+        <td class="step-num">7</td>
+        <td>Calcular apuração de ICMS por filial e consolidar em planilha resumo</td>
+        <td>Analista Fiscal / Excel</td>
+        <td><span class="badge badge-manual">Manual</span></td>
+        <td>60 min</td>
+      </tr>
+      <tr>
+        <td class="step-num">8</td>
+        <td>Gerar DARF (PIS/COFINS) e DARE (ICMS) no portal da Receita Federal e SEFAZ</td>
+        <td>Analista Fiscal / Portal RF + Portal SEFAZ</td>
+        <td><span class="badge badge-manual">Manual</span></td>
+        <td>30 min</td>
+      </tr>
+      <tr>
+        <td class="step-num">9</td>
+        <td>Gerar e assinar digitalmente a EFD-Contribuições e transmitir ao SPED via PGE</td>
+        <td>Analista Fiscal / SPED PGE</td>
+        <td><span class="badge badge-sistema">Sistema</span></td>
+        <td>20 min</td>
+      </tr>
+      <tr>
+        <td class="step-num">10</td>
+        <td>Salvar planilha finalizada no SharePoint e notificar Gerência e Jurídico por e-mail</td>
+        <td>Analista Fiscal / SharePoint + Outlook</td>
+        <td><span class="badge badge-manual">Manual</span></td>
+        <td>10 min</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ── EXCEÇÕES ── -->
+  <h2>7. Exceções e Regras de Negócio</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:35%">Situação de exceção</th>
+        <th>Tratamento</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Divergência de valor &lt; R$ 10,00</td>
+        <td>Ignorar — tolerância definida pela Gerência Fiscal (Memo 2023-45)</td>
+      </tr>
+      <tr>
+        <td>NF-e cancelada após escrituração</td>
+        <td>Analista registra ajuste manual no SPED e notifica Jurídico</td>
+      </tr>
+      <tr>
+        <td>Filial não envia planilha de NFS-e no prazo</td>
+        <td>Analista aguarda até D+3 e escalona para gerente da filial via e-mail</td>
+      </tr>
+      <tr>
+        <td>Portal SEFAZ indisponível no prazo</td>
+        <td>Registrar protocolo de tentativa e emitir DARE no dia seguinte; sem risco de multa.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="margin-top:8px; font-size:9.5pt; color:#475569;">
+    As exceções são relativamente poucas e possuem regras claras e documentadas. 
+    Todos os executores realizam as mesmas atividades com a mesma ordem e padrão de arquivos.
+    Não há decisões subjetivas — apenas verificação de regras pré-definidas.
+  </p>
+
+  <!-- ── PONTOS DE DOR ── -->
+  <h2>8. Pontos de Dor e Oportunidades</h2>
+  <ul class="pain-list">
+    <li><strong>Volume crescente:</strong> O número de documentos fiscais aumentou 35% nos últimos 2 anos, sem aumento de equipe.</li>
+    <li><strong>Retrabalho na consolidação:</strong> A etapa 3 (consolidar NFS-e das filiais) consome ~40 min e é 100% manual; erros de copiar/colar são frequentes.</li>
+    <li><strong>SLA pressionado:</strong> Em 3 dos últimos 12 meses a entrega ocorreu no último dia do prazo, gerando risco de multa.</li>
+    <li><strong>Baixo valor agregado:</strong> Mais de 70% das etapas são mecânicas — copiar dados entre sistemas e verificar regras fixas.</li>
+    <li><strong>Dependência de pessoas:</strong> Apenas 1 analista domina todas as etapas; ausências comprometem o prazo.</li>
+  </ul>
+
+  <!-- ── HISTÓRICO ── -->
+  <h2>9. Histórico de Alterações</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Versão</th>
+        <th>Data</th>
+        <th>Alteração</th>
+        <th>Autor</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1.0</td><td>Jan/2022</td><td>Criação do documento</td><td>Ricardo Mendes</td></tr>
+      <tr><td>2.0</td><td>Mar/2023</td><td>Inclusão da etapa de NFS-e das filiais e layout de planilha padronizado</td><td>Fernanda Oliveira</td></tr>
+      <tr><td>2.1</td><td>Mar/2024</td><td>Atualização de SLA e inclusão de exceção portal SEFAZ</td><td>Fernanda Oliveira</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ── FOOTER ── -->
+  <div class="footer">
+    <span>POP-FIS-012 v2.1 — Conciliação Fiscal Mensal — Confidencial</span>
+    <span>Aprovado por Gerência Fiscal em 10/03/2024</span>
+  </div>
+
+</div>
+
+<!-- Print button (screen only) -->
+<div class="print-bar no-print">
+  <button class="print-btn" onclick="window.print()">⬇ Salvar como PDF (Ctrl+P)</button>
+</div>
+
+</body>
+</html>

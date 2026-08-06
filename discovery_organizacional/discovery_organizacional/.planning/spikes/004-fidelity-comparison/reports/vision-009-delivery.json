@@ -1,0 +1,480 @@
+{
+  "ok": true,
+  "ms": 17289,
+  "nodes": 26,
+  "edges": 25,
+  "sampleLabels": [
+    "Webhook",
+    "Webhook",
+    "Planning de Release (Planning)",
+    "(vazio)",
+    "Fluxo de Change",
+    "Sprint Planning",
+    "Desenvolvimento do Indicador",
+    "Code Review",
+    "QA Integrado",
+    "(vazio)",
+    "Fluxo de Change",
+    "Validação do PO / Cliente",
+    "(vazio)",
+    "Revisar o fluxo",
+    "Lista Aprendida e Não Incorporada"
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "label": "Webhook",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 45,
+          "y": 215,
+          "width": 80,
+          "height": 80
+        }
+      },
+      {
+        "id": "n2",
+        "label": "Webhook",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 45,
+          "y": 315,
+          "width": 80,
+          "height": 80
+        }
+      },
+      {
+        "id": "n3",
+        "label": "Planning de Release (Planning)",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 155,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n4",
+        "label": "",
+        "shape": "rhombus",
+        "bbox": {
+          "x": 365,
+          "y": 285,
+          "width": 120,
+          "height": 40
+        }
+      },
+      {
+        "id": "n5",
+        "label": "Fluxo de Change",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 505,
+          "y": 265,
+          "width": 80,
+          "height": 80
+        }
+      },
+      {
+        "id": "n6",
+        "label": "Sprint Planning",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 625,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n7",
+        "label": "Desenvolvimento do Indicador",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 835,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n8",
+        "label": "Code Review",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1045,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n9",
+        "label": "QA Integrado",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1255,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n10",
+        "label": "",
+        "shape": "rhombus",
+        "bbox": {
+          "x": 1465,
+          "y": 285,
+          "width": 120,
+          "height": 40
+        }
+      },
+      {
+        "id": "n11",
+        "label": "Fluxo de Change",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 1605,
+          "y": 265,
+          "width": 80,
+          "height": 80
+        }
+      },
+      {
+        "id": "n12",
+        "label": "Validação do PO / Cliente",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1725,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n13",
+        "label": "",
+        "shape": "rhombus",
+        "bbox": {
+          "x": 1935,
+          "y": 285,
+          "width": 120,
+          "height": 40
+        }
+      },
+      {
+        "id": "n14",
+        "label": "Revisar o fluxo",
+        "shape": "rhombus",
+        "bbox": {
+          "x": 625,
+          "y": 145,
+          "width": 120,
+          "height": 40
+        }
+      },
+      {
+        "id": "n15",
+        "label": "Lista Aprendida e Não Incorporada",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 785,
+          "y": 105,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n16",
+        "label": "Reconhecimento da Release",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 995,
+          "y": 105,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n17",
+        "label": "Release",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 2055,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n18",
+        "label": "Aprovação Formal da Sprint",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 2265,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n19",
+        "label": "Controle de armazenamento de pacotes",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 2475,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n20",
+        "label": "Garantia de 90 dias",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 2685,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n21",
+        "label": "Training Set",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 2895,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n22",
+        "label": "",
+        "shape": "rhombus",
+        "bbox": {
+          "x": 3105,
+          "y": 285,
+          "width": 120,
+          "height": 40
+        }
+      },
+      {
+        "id": "n23",
+        "label": "Envio do exemplo para novo projeto",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 3245,
+          "y": 265,
+          "width": 180,
+          "height": 80
+        }
+      },
+      {
+        "id": "n24",
+        "label": "FIM",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 3465,
+          "y": 215,
+          "width": 80,
+          "height": 80
+        }
+      },
+      {
+        "id": "n25",
+        "label": "FIM",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 3465,
+          "y": 315,
+          "width": 80,
+          "height": 80
+        }
+      },
+      {
+        "id": "n26",
+        "label": "Documento Interno",
+        "shape": "sticky",
+        "bbox": {
+          "x": 3465,
+          "y": 45,
+          "width": 180,
+          "height": 80
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "source": "n1",
+        "target": "n3",
+        "style": "solid"
+      },
+      {
+        "id": "e2",
+        "source": "n2",
+        "target": "n3",
+        "style": "solid"
+      },
+      {
+        "id": "e3",
+        "source": "n3",
+        "target": "n4",
+        "style": "solid"
+      },
+      {
+        "id": "e4",
+        "source": "n4",
+        "target": "n5",
+        "label": "Não",
+        "style": "solid"
+      },
+      {
+        "id": "e5",
+        "source": "n4",
+        "target": "n6",
+        "label": "Sim",
+        "style": "solid"
+      },
+      {
+        "id": "e6",
+        "source": "n6",
+        "target": "n7",
+        "style": "solid"
+      },
+      {
+        "id": "e7",
+        "source": "n7",
+        "target": "n8",
+        "style": "solid"
+      },
+      {
+        "id": "e8",
+        "source": "n8",
+        "target": "n9",
+        "style": "solid"
+      },
+      {
+        "id": "e9",
+        "source": "n9",
+        "target": "n10",
+        "style": "solid"
+      },
+      {
+        "id": "e10",
+        "source": "n10",
+        "target": "n11",
+        "label": "Não",
+        "style": "solid"
+      },
+      {
+        "id": "e11",
+        "source": "n10",
+        "target": "n12",
+        "label": "Sim",
+        "style": "solid"
+      },
+      {
+        "id": "e12",
+        "source": "n12",
+        "target": "n13",
+        "style": "solid"
+      },
+      {
+        "id": "e13",
+        "source": "n13",
+        "target": "n11",
+        "label": "Não",
+        "style": "solid"
+      },
+      {
+        "id": "e14",
+        "source": "n13",
+        "target": "n17",
+        "label": "Sim",
+        "style": "solid"
+      },
+      {
+        "id": "e15",
+        "source": "n14",
+        "target": "n15",
+        "style": "solid"
+      },
+      {
+        "id": "e16",
+        "source": "n15",
+        "target": "n16",
+        "style": "solid"
+      },
+      {
+        "id": "e17",
+        "source": "n16",
+        "target": "n9",
+        "style": "solid"
+      },
+      {
+        "id": "e18",
+        "source": "n17",
+        "target": "n18",
+        "style": "solid"
+      },
+      {
+        "id": "e19",
+        "source": "n18",
+        "target": "n19",
+        "style": "solid"
+      },
+      {
+        "id": "e20",
+        "source": "n19",
+        "target": "n20",
+        "style": "solid"
+      },
+      {
+        "id": "e21",
+        "source": "n20",
+        "target": "n21",
+        "style": "solid"
+      },
+      {
+        "id": "e22",
+        "source": "n21",
+        "target": "n22",
+        "style": "solid"
+      },
+      {
+        "id": "e23",
+        "source": "n22",
+        "target": "n23",
+        "label": "Recomendado",
+        "style": "solid"
+      },
+      {
+        "id": "e24",
+        "source": "n22",
+        "target": "n25",
+        "label": "Sem reincidência",
+        "style": "solid"
+      },
+      {
+        "id": "e25",
+        "source": "n23",
+        "target": "n24",
+        "style": "solid"
+      }
+    ],
+    "method": "vision",
+    "warnings": [
+      "Nó n4: label não identificado na imagem",
+      "Nó n10: label não identificado na imagem",
+      "Nó n13: label não identificado na imagem",
+      "Nó n22: label não identificado na imagem"
+    ]
+  }
+}

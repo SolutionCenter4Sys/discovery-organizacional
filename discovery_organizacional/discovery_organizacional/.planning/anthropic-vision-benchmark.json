@@ -1,0 +1,147 @@
+{
+  "pdfPath": "C:\\Users\\PedroRobertRezende\\Downloads\\003 Negócios 1.pdf",
+  "benchmarkDate": "2026-06-26",
+  "recommendedModel": "claude-haiku-4-5",
+  "bestQualityModel": "claude-sonnet-4-6",
+  "openAiReference": {
+    "model": "gpt-5.2",
+    "provider": "openai",
+    "score": 0.888,
+    "costPerImportUsd": 0.0158,
+    "valueScore": 56,
+    "note": "Referência do benchmark OpenAI (26/06/2026)"
+  },
+  "costComparisonNote": "Custo Anthropic = input_tokens×$/M_in + output_tokens×$/M_out. GPT-5.2 ref: $1.75/M in, $14/M out.",
+  "results": [
+    {
+      "model": "claude-haiku-4-5",
+      "provider": "anthropic",
+      "ok": true,
+      "elapsedMs": 9378,
+      "nodes": 11,
+      "edges": 10,
+      "rhombus": 0,
+      "score": 0.342,
+      "labelRecall": 0.182,
+      "missingLabels": [
+        "Oportunidade",
+        "Posicionamento para as áreas envolvidas",
+        "Acompanhamento interno das soluções",
+        "No Go",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "Compartilhamento de informações internamente",
+        "Mantém Fluxo de Prospecção",
+        "Término de relacionamento com cliente"
+      ],
+      "forbiddenHits": [],
+      "usage": {
+        "model": "claude-haiku-4-5",
+        "prompt_tokens": 2102,
+        "completion_tokens": 1853,
+        "total_tokens": 3955,
+        "estimated_cost_usd": 0.011367,
+        "call_count": 1
+      },
+      "valueScore": 30,
+      "costPerImportUsd": 0.01137,
+      "labels": [
+        "Início",
+        "Prospecção e proposta",
+        "Caso não seja ideal",
+        "Acompanhamento com foco em resultado",
+        "Acompanhamento das soluções",
+        "Comunicação da proposta ao cliente",
+        "Saída de Relacionamento",
+        "Acompanhamento periódico de Pós Venda",
+        "Acompanhamento de informações",
+        "Fim",
+        "Fim alternativo"
+      ]
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "provider": "anthropic",
+      "ok": true,
+      "elapsedMs": 33777,
+      "nodes": 12,
+      "edges": 10,
+      "rhombus": 2,
+      "score": 0.754,
+      "labelRecall": 0.636,
+      "missingLabels": [
+        "Posicionamento para as áreas envolvidas",
+        "Acompanhamento periódico de Pós Venda",
+        "Mantém Fluxo de Prospecção",
+        "Término de relacionamento com cliente"
+      ],
+      "forbiddenHits": [],
+      "usage": {
+        "model": "claude-sonnet-4-6",
+        "prompt_tokens": 2103,
+        "completion_tokens": 2366,
+        "total_tokens": 4469,
+        "estimated_cost_usd": 0.041799,
+        "call_count": 1
+      },
+      "valueScore": 18,
+      "costPerImportUsd": 0.0418,
+      "labels": [
+        "Oportunidade",
+        "Posicionamento para as demais envolvidas",
+        "Acompanhamento interno das soluções",
+        "No Go",
+        "Caso não seja viável",
+        "Acompanhamento das soluções com cliente",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "Compartilhamento de informações internamente",
+        "Entrega / Conclusão do projeto ou serviço",
+        "Gestão de risco para clientes homologados que",
+        "(∅)"
+      ]
+    },
+    {
+      "model": "claude-opus-4-6",
+      "provider": "anthropic",
+      "ok": true,
+      "elapsedMs": 26949,
+      "nodes": 11,
+      "edges": 9,
+      "rhombus": 2,
+      "score": 0.681,
+      "labelRecall": 0.545,
+      "missingLabels": [
+        "Oportunidade",
+        "Posicionamento para as áreas envolvidas",
+        "Acompanhamento periódico de Pós Venda",
+        "Mantém Fluxo de Prospecção",
+        "Término de relacionamento com cliente"
+      ],
+      "forbiddenHits": [],
+      "usage": {
+        "model": "claude-opus-4-6",
+        "prompt_tokens": 2103,
+        "completion_tokens": 2196,
+        "total_tokens": 4299,
+        "estimated_cost_usd": 0.065415,
+        "call_count": 1
+      },
+      "valueScore": 10,
+      "costPerImportUsd": 0.06542,
+      "labels": [
+        "Start",
+        "Processamento para as áreas envolvidas",
+        "Acompanhamento interno das soluções",
+        "No Go",
+        "(∅)",
+        "Acompanhamento das soluções com cliente",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "Compartilhamento de informações internamente",
+        "(∅)",
+        "ALMS"
+      ]
+    }
+  ]
+}

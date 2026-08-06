@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    { "id": "start", "label": "Início", "shape": "ellipse" },
+    { "id": "decision", "label": "Decidir?", "shape": "rhombus" },
+    { "id": "end", "label": "Fim", "shape": "ellipse" }
+  ],
+  "edges": [
+    { "id": "e1", "source": "start", "target": "decision" },
+    { "id": "e2", "source": "decision", "target": "end" }
+  ],
+  "method": "mock"
+}

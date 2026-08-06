@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    { "id": "upstream", "label": "Anterior", "shape": "rectangle" },
+    { "id": "start", "label": "Início", "shape": "ellipse" },
+    { "id": "next", "label": "Próximo", "shape": "rectangle" }
+  ],
+  "edges": [
+    { "id": "e-in", "source": "upstream", "target": "start" },
+    { "id": "e-out", "source": "start", "target": "next" }
+  ],
+  "method": "mock"
+}

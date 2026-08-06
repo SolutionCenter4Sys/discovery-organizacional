@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "label": "Início",
+      "shape": "ellipse"
+    },
+    {
+      "id": "n-rect",
+      "label": "Aprovado?",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n-rhombus",
+      "label": "Condição",
+      "shape": "rhombus"
+    },
+    {
+      "id": "n-sticky",
+      "label": "Nota de contexto",
+      "shape": "sticky"
+    },
+    {
+      "id": "end",
+      "label": "Fim",
+      "shape": "ellipse"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-start-rect",
+      "source": "start",
+      "target": "n-rect"
+    },
+    {
+      "id": "e-rect-rhombus",
+      "source": "n-rect",
+      "target": "n-rhombus"
+    },
+    {
+      "id": "e-rhombus-end",
+      "source": "n-rhombus",
+      "target": "end",
+      "label": "Sim",
+      "style": "dashed"
+    },
+    {
+      "id": "e-rhombus-sticky",
+      "source": "n-rhombus",
+      "target": "n-sticky"
+    }
+  ],
+  "method": "mock"
+}

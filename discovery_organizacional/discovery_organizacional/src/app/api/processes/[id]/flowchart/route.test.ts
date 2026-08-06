@@ -1,0 +1,56 @@
+import { beforeEach, describe, expect, it, vi } from "vitest";
+
+vi.mock("next/server", () => ({
+  NextRequest: class {},
+  NextResponse: {
+    json: (data: unknown, init?: { status?: number }) => ({
+      status: init?.status ?? 200,
+      data,
+    }),
+  },
+}));
+
+vi.mock("@/lib/db/require-auth", () => ({
+  AuthError: class AuthError extends Error {
+    status: number;
+    constructor(status: number, message: string) {
+      super(message);
+      this.status = status;
+    }
+  },
+  requireAuth: vi.fn(),
+}));
+
+vi.mock("@/lib/db/flowchart-queries", () => ({
+  getCurrentFlowchart: vi.fn(),
+}));
+
+import { requireAuth, AuthError } from "@/lib/db/require-auth";
+import { getCurrentFlowchart } from "@/lib/db/flowchart-queries";
+import { GET } from "./route";
+
+const ctx = { params: Promise.resolve({ id: "p1" }) };
+
+describe("GET /api/processes/[id]/flowchart", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    vi.mocked(requireAuth).mockResolvedValue(undefined);
+  });
+
+  it("401 sem auth", async () => {
+    vi.mocked(requireAuth).mockRejectedValue(new AuthError(401, "Não autenticado"));
+    const res = (await GET({} as never, ctx)) as { status: number };
+    expect(res.status).toBe(401);
+  });
+
+  it("retorna versão ativa", async () => {
+    vi.mocked(getCurrentFlowchart).mockResolvedValue({
+      id: "fc1",
+      status: "approved",
+      reactflow_json: { version: 2, nodes: [], edges: [] },
+    } as never);
+    const res = (await GET({} as never, ctx)) as { status: number; data: { id: string } };
+    expect(res.status).toBe(200);
+    expect(res.data.id).toBe("fc1");
+  });
+});

@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "id": "s1",
+      "label": "Início A",
+      "shape": "ellipse",
+      "bbox": { "x": 0, "y": 0, "width": 80, "height": 40 }
+    },
+    {
+      "id": "s2",
+      "label": "Início B",
+      "shape": "ellipse",
+      "bbox": { "x": 300, "y": 0, "width": 80, "height": 40 }
+    },
+    { "id": "mid", "label": "Meio", "shape": "rectangle" }
+  ],
+  "edges": [
+    { "id": "e1", "source": "s1", "target": "mid" },
+    { "id": "e2", "source": "s2", "target": "mid" }
+  ],
+  "method": "mock"
+}

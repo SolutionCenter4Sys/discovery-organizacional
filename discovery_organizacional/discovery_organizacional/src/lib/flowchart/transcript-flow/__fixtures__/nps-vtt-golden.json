@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "processName": "Fluxo NPS Delivery",
+    "processExperts": ["Monica Fogaça de Aguiar Mansano"],
+    "speakers": ["Monica Fogaça de Aguiar Mansano"],
+    "sourceFile": "teams-gravacao-discovery.vtt",
+    "durationHint": "~3min (fixture; produção até 1h)"
+  },
+  "expectedElementKinds": {
+    "start_event": { "min": 1, "max": 2 },
+    "end_event": { "min": 1, "max": 3 },
+    "activity": { "min": 8, "max": 20 },
+    "gateway_exclusive": { "min": 2, "max": 5 },
+    "system_task": { "min": 0, "max": 4 }
+  },
+  "maxGatewayRatio": 0.35,
+  "requiredActivityLabels": [
+    "Preparar NPS",
+    "reunião",
+    "Enviar",
+    "Analisar"
+  ],
+  "requiredGatewayPatterns": [
+    "final do mês",
+    "final do projeto"
+  ],
+  "forbiddenPatterns": [
+    { "kind": "gateway_exclusive", "labelContains": "Preparar" },
+    { "kind": "gateway_exclusive", "labelContains": "Aguardar" },
+    { "kind": "gateway_exclusive", "labelContains": "Enviar" }
+  ],
+  "requiredActors": ["PMO"],
+  "requiredSystems": ["Power BI"]
+}

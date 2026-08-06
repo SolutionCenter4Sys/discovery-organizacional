@@ -1,0 +1,745 @@
+{
+  "file": "004 Solution Center (1) (1).pdf",
+  "context": {
+    "flowTexts": 824,
+    "rawShapes": 99,
+    "rawLines": 66,
+    "expectedNodes": 206
+  },
+  "strategies": [
+    {
+      "id": "rect19-only",
+      "name": "A: rect19 (baseline spike 003)",
+      "ok": true,
+      "ms": 408,
+      "score": 0.09,
+      "metrics": {
+        "strategy": "rect19-only",
+        "nodes": 2,
+        "edges": 3,
+        "labeledNodes": 2,
+        "labelCoverage": 0,
+        "rawShapes": 99,
+        "rawLines": 66,
+        "flowTextRuns": 824,
+        "edgeLineRatio": 0.05
+      },
+      "topologyOk": true,
+      "topologyWarnings": 0,
+      "sampleLabels": [
+        "Fluxo de entrega",
+        "uxo de"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "shape-0",
+            "label": "Fluxo de entrega",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 0,
+              "y": -64.96188999999998,
+              "width": 757.79688,
+              "height": 257.92188
+            }
+          },
+          {
+            "id": "shape-1",
+            "label": "uxo de",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 0,
+              "y": -3430.30071,
+              "width": 10645.2178,
+              "height": 3623.2607
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge-0",
+            "source": "shape-0",
+            "target": "shape-1"
+          },
+          {
+            "id": "edge-1",
+            "source": "shape-0",
+            "target": "shape-1"
+          },
+          {
+            "id": "edge-2",
+            "source": "shape-0",
+            "target": "shape-1"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": []
+      }
+    },
+    {
+      "id": "bezier-ctm",
+      "name": "B: bezier + CTM",
+      "ok": true,
+      "ms": 433,
+      "score": 0.4,
+      "metrics": {
+        "strategy": "bezier-ctm",
+        "nodes": 16,
+        "edges": 25,
+        "labeledNodes": 16,
+        "labelCoverage": 0.06,
+        "rawShapes": 99,
+        "rawLines": 66,
+        "flowTextRuns": 824,
+        "edgeLineRatio": 0.38
+      },
+      "topologyOk": true,
+      "topologyWarnings": 0,
+      "sampleLabels": [
+        "Quali caçã o GOV",
+        "Aprova a execução da entrega e autoriza o início do planejamento operacional.",
+        "namento com Cliente",
+        "custos de nidos e acompanhamento no BI. Aceite formal do Cliente",
+        "Preenchimento do PW + Proposta Comercial",
+        "Preenchimento do PW + Proposta Comercial",
+        "cliente Preenchimento do PW + Proposta Comercial",
+        "Reunião de alinhamento para de nições"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "n-0",
+            "label": "Quali caçã o GOV",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 215.99416392060567,
+              "y": 127.45507482011931,
+              "width": 10.55852545938302,
+              "height": 6.789859347519709
+            }
+          },
+          {
+            "id": "n-3",
+            "label": "Aprova a execução da entrega e autoriza o início do planejamento operacional.",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 254.745781385592,
+              "y": 76.0880392296649,
+              "width": 15.378482292346462,
+              "height": 6.408760628968295
+            }
+          },
+          {
+            "id": "n-12",
+            "label": "namento com Cliente",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 82.6421533565768,
+              "y": 71.23406583191381,
+              "width": 8.971953610168583,
+              "height": 6.408760628968295
+            }
+          },
+          {
+            "id": "n-13",
+            "label": "custos de nidos e acompanhamento no BI. Aceite formal do Cliente",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 191.0086888413043,
+              "y": 71.23406583191381,
+              "width": 8.971953610168583,
+              "height": 6.408760628968295
+            }
+          },
+          {
+            "id": "n-20",
+            "label": "Preenchimento do PW + Proposta Comercial",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 164.13648276097962,
+              "y": 17.652845984464705,
+              "width": 12.663642294054938,
+              "height": 5.091074795953375
+            }
+          },
+          {
+            "id": "n-21",
+            "label": "Preenchimento do PW + Proposta Comercial",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 166.8822290465735,
+              "y": 71.8942722044052,
+              "width": 12.663642294054938,
+              "height": 5.091074795953361
+            }
+          },
+          {
+            "id": "n-22",
+            "label": "cliente Preenchimento do PW + Proposta Comercial",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 154.99903754170649,
+              "y": 128.49140104619138,
+              "width": 12.663642294054938,
+              "height": 5.091074795953368
+            }
+          },
+          {
+            "id": "n-23",
+            "label": "Reunião de alinhamento para de nições",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 282.11310264528686,
+              "y": 76.0880392296649,
+              "width": 15.378482292346462,
+              "height": 6.408760628968295
+            }
+          },
+          {
+            "id": "n-24",
+            "label": "A aprovação deve ser acompanhada de orientações sobre: • Ponto de contato para follow- • Limites ou restrições (ex: orçamento máximo ou esforço em horas) Reprova e retorna para Comercial/Solution com observações.",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 254.4306637987219,
+              "y": 127.45609388932921,
+              "width": 15.865539213285587,
+              "height": 6.408760628968295
+            }
+          },
+          {
+            "id": "n-30",
+            "label": "mail de solicitação para GOV",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 189.7708504928809,
+              "y": 127.83121147369931,
+              "width": 8.971953610168583,
+              "height": 6.408760628968295
+            }
+          },
+          {
+            "id": "n-37",
+            "label": "Cabe ajustes?",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 281.2016236036281,
+              "y": 127.51509161761861,
+              "width": 10.55852545938302,
+              "height": 6.789859347519709
+            }
+          },
+          {
+            "id": "n-40",
+            "label": "Criação do projeto no portal",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 255.36842775964837,
+              "y": 16.99264465197311,
+              "width": 8.971953610168583,
+              "height": 6.4087606289683094
+            }
+          },
+          {
+            "id": "n-41",
+            "label": "Quali caçã o Área",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 190.21725299464367,
+              "y": 16.804070390578033,
+              "width": 10.55852545938302,
+              "height": 6.789859347519695
+            }
+          },
+          {
+            "id": "n-42",
+            "label": "Aprova a execução da entrega e autoriza o início do planejamento operacional.",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 216.7180877700793,
+              "y": 16.99264465197311,
+              "width": 15.378482292346433,
+              "height": 6.4087606289683094
+            }
+          },
+          {
+            "id": "n-43",
+            "label": "Registro da aprovação no CRM e/ou Azure Reprova e retorna para Comercial/Solution com observações.",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 216.7180877700793,
+              "y": 48.20960199126648,
+              "width": 15.865539213285587,
+              "height": 6.4087606289683094
+            }
+          },
+          {
+            "id": "n-44",
+            "label": "Cabe ajustes?",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 242.62629801093337,
+              "y": 48.11855172580792,
+              "width": 10.55852545938302,
+              "height": 6.789859347519695
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e-0",
+            "source": "n-0",
+            "target": "n-3"
+          },
+          {
+            "id": "e-1",
+            "source": "n-23",
+            "target": "n-37"
+          },
+          {
+            "id": "e-8",
+            "source": "n-20",
+            "target": "n-21"
+          },
+          {
+            "id": "e-9",
+            "source": "n-21",
+            "target": "n-22"
+          },
+          {
+            "id": "e-10",
+            "source": "n-21",
+            "target": "n-13"
+          },
+          {
+            "id": "e-11",
+            "source": "n-3",
+            "target": "n-23"
+          },
+          {
+            "id": "e-12",
+            "source": "n-13",
+            "target": "n-23"
+          },
+          {
+            "id": "e-13",
+            "source": "n-3",
+            "target": "n-24"
+          },
+          {
+            "id": "e-14",
+            "source": "n-0",
+            "target": "n-24"
+          },
+          {
+            "id": "e-21",
+            "source": "n-22",
+            "target": "n-30"
+          },
+          {
+            "id": "e-22",
+            "source": "n-30",
+            "target": "n-0"
+          },
+          {
+            "id": "e-26",
+            "source": "n-24",
+            "target": "n-37"
+          },
+          {
+            "id": "e-27",
+            "source": "n-37",
+            "target": "n-12"
+          },
+          {
+            "id": "e-31",
+            "source": "n-40",
+            "target": "n-23"
+          },
+          {
+            "id": "e-32",
+            "source": "n-40",
+            "target": "n-44"
+          },
+          {
+            "id": "e-33",
+            "source": "n-20",
+            "target": "n-41"
+          },
+          {
+            "id": "e-34",
+            "source": "n-41",
+            "target": "n-42"
+          },
+          {
+            "id": "e-35",
+            "source": "n-41",
+            "target": "n-43"
+          },
+          {
+            "id": "e-36",
+            "source": "n-42",
+            "target": "n-43"
+          },
+          {
+            "id": "e-37",
+            "source": "n-42",
+            "target": "n-40"
+          },
+          {
+            "id": "e-38",
+            "source": "n-43",
+            "target": "n-13"
+          },
+          {
+            "id": "e-39",
+            "source": "n-43",
+            "target": "n-44"
+          },
+          {
+            "id": "e-40",
+            "source": "n-44",
+            "target": "n-12"
+          },
+          {
+            "id": "e-41",
+            "source": "n-44",
+            "target": "n-0"
+          },
+          {
+            "id": "e-47",
+            "source": "n-41",
+            "target": "n-13"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 34 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "text-cluster",
+      "name": "C: text-cluster",
+      "ok": true,
+      "ms": 430,
+      "score": 0.2,
+      "metrics": {
+        "strategy": "text-cluster",
+        "nodes": 1,
+        "edges": 0,
+        "labeledNodes": 1,
+        "labelCoverage": 1.05,
+        "rawShapes": 99,
+        "rawLines": 66,
+        "flowTextRuns": 824,
+        "edgeLineRatio": 0
+      },
+      "topologyOk": true,
+      "topologyWarnings": 1,
+      "sampleLabels": [
+        "Aprova a execução da Criação do CASO 1: A área possui Preenchimento do PW Quali caçã entrega e autoriza o início projeto no orçamento próprio + Proposta Comercial o Área do planejamento portal Validado operacional. xo do PMO ebrado. O senho foi dado com RESPONSÁVEL: Área designada servações RESPONSÁVEL: VMO CATÁLOGO DE ENTREGÁVEIS: RESPONSÁVEL: Área designada RESPONSÁVEL: Solution center Área valida PW, equipe, roadmap e entregáveis RELACIONADAS: Área designada (Delivery, Caso a estimativa esteja inconsistente, solicita Regras: RELACIONADAS: Negócio + Área Studio, Parceiro...) ajustes antes do “Go”. O orçamento disponível designada (Delivery, Studio, ENTREGÁVEIS DA AREA: refere- se a esforço e Parceiro...) NO GO PREMISSAS: Aprovação formal via e- mail (com cópia para: capacidade CATÁLOGO DE ENTREGÁVEIS: Criar o projeto no portal usando o Negócio, Solution Center, Delivery, VMO). (equipe/orçamento anual) já Planilha de custo (PW) SIM já existe orçamento da propria area. Con rmação do modelo de custeio validado: proposta no previstos no planejamento nição de equipe (sempre CRM • ORÇAMENTO DA AREA estratégico daquela área; ter um orquestrador; PO, Responsabilidade Area Autorização para início da execução. Se a área não tiver recursos ou Scrum, GP alguém que irá designada Registro da aprovação no CRM e/ou Azure não considerar estratégico, puxar as ações) RESPONSÁVEL: Negócios deve escalar à Governança nição de Roadmap Atualização do AZURE quando houver transferência nição de entregaveis Reprova e retorna para RELACIONADAS: Solution center + Cabe de orçamento entre áreas: Comercial/Solution com Alçada local aprovada Área designada (Delivery, Studio, Atividades ajustes? observações. VMO organiza o Quando identi cado ajuste SIM Parceiro...) + VMO Responsabilidades replanejamento orçamentário necessário, Datas orçamentário e validação Solution Center aciona o VMO Ações obrigatórias: Objetivos RESPONSÁVEL: Área designada com Planejamento & para replanejamento formal Identi car e relacionar a POC ENTREGÁVEIS: Controle à oportunidade/proposta Documento ou e- mail com justi cativa formal da Formalização deve ocorrer ENTREGÁVEIS: mail para GOV caso tenham ajustes existente no CRM reprovação. como se fosse um projeto Planilha de custo Aproveitar o contexto da Indicação objetiva dos pontos que precisam ser normal , com PW, centros de Justi cativa oportunidade como input para Realização de Não corrigidos (quando uma área recusar executar custos de nidos e Alçada local aprovada A solicitação de ajuste quali cação uma POC/POT/Prototipo usando seu próprio POC/POT/Protótipo/Vi Não acompanhamento no BI. Atualizar o CRM antes de abilidade está orçamento, deverá formalizar o motivo da INICIO seguir para vinculada a uma SIM recusa SIM oportunidade/propost estimativa/investimento Abertura da Preciso acionar Quem vai CASO 2: O cliente namento Aceite formal Aciona a area Preenchimento do PW Ex: “Fora da estratégia atual”; a já existente no CRM? Sim demanda no alguma outra custear a pagará (antecipado ou Fluxo da POC segue com Cliente do Cliente adicional + Proposta Comercial “Falta de recursos”; CRM área? entrega? condicional) independente, mas com Envia e- mail “Capacidade produtiva indisponível”. Aprova a execução da Continuaçã Validação recebido pelo Apresentação ao Encerramento Formal Compliance do vínculo formal no CRM. Fluxo de entrega Reunião de alinhamento Compliance Execução Técnica + Fluxo de Reuniões de Não NÃO Sim entrega e autoriza o início Direcionamento claro: o para Ajustes ? Interna da Kicko da Entrega cliente Cliente da demanda Ajustes ? proposta ecossistema RESPONSÁVEL: Negócios NÃO RESPONSÁVEL: Solution center RESPONSÁVEL: Solution da area designada para de nições VMO - criação do projeto entrega da área designada acompanhamento RESPONSÁVEL: Negócios do planejamento RESPONSÁVEL: Solution center proposta? Entrega • Reavaliar proposta? solicitando a center operacional. proposta • Voltar ao cliente? RELACIONADAS: Solution RELACIONADAS: Negócio + Área RELACIONADAS: Solution RELACIONADAS: Negócio + Área • Solicitar revisão técnica? center + Área designada designada (Delivery, Studio, RELACIONADAS: Negócio + RESPONSÁVEL: Negócio RESPONSÁVEL: Governança RESPONSÁVEL: Solution Center RESPONSÁVEL: Área Center + Área designada RESPONSÁVEL: Área designada ainda não há RESPONSÁVEL: Área designada RESPONSÁVEL: Área designada RESPONSÁVEL: Negócio designada (Delivery, Studio, RESPONSÁVEL: VMO Não Responsável: VMO Responsável: VMO (Delivery, Studio, Parceiro...) proposta Área designada (Delivery, CATÁLOGO DE ENTREGÁVEIS: designada (Delivery, (Delivery, Studio, Parceiro...) (Delivery, Studio...) (Delivery, Studio...) (Delivery, Studio...) Parceiro...) Parceiro...) Studio, Parceiro...) CÓPIA PARA: Solution Center + VMO + GOV Governança apenas valida — não RELACIONADAS: Área designada Studio...) RELACIONADAS: Negócio + Solution CÓPIA PARA: Solution Center + RELACIONADAS: Cliente + RELACIONADAS: Negócio + ENTREGÁVEIS: CATÁLOGO DE ENTREGÁVEIS: + Área designada (Delivery, Studio...) recalcula (Delivery, Studio, Parceiro...) RELACIONADAS: Negócio + Envio da Proposta Comercial Center + VMO + GOV RELACIONADAS: Negócio + RELACIONADAS: Negócio + VMO + GOV + Área designada Recebe demanda e quali ca. Negócio + Solution Center + Área Solution Center + Área designada Criar o Projeto Cadastra uma nova Planilha de custo (PW) RESPONSÁVEL: Negócios Envio de solicitação formal de Caso a estimativa esteja Solution Center + VMO + para o cliente com solicitação Entregáveis obrigatórios: Solution Center + VMO + GOV Solution Center + VMO + GOV (Delivery, Studio...) designada (Delivery, Studio...) (Delivery, Studio, Parceiro...) GOV Lançamento deve ser oportunidade no CRM. Construção de proposta apoio às áreas envolvidas. PREMISSAS: inconsistente, solicita ajustes OBJETIVOS: GOV de aprovação dos termos POC marcada como Concluída e QUALIFICAÇÃO: realizado na atividade\" POC\" comercial RELACIONADAS: Solution center + (TBD: Solicitação de demanda) Comercial cria nova oportunidade no antes do “Go”. Alinhar o escopo nal Objetivos: Aproveitada no CRM Controles padrão (independente Objetivos: Inicia a atividade preparatória: SLA: Semanal até nal da atuação ENTREGÁVEIS: Modelo de entrega : (TBD) QUALIFICAÇÃO: nição de equipe (sempre Área designada (Delivery, Studio, CRM com a entrega completa ENTREGÁVEIS DE GOV: aprovado Apresentar os Atualização nal do Azure da área): Garantir que a entrega está ne escopo preliminar (Healthcheck) Atualização do AZURE Cria o card no Azure Modelo de pré- vendas: ter um orquestrador; PO, Parceiro...) + VMO QUALIFICAÇÃO: PMO cria o projeto em Azure com novo Aprovação formal via e- mail (com Relembrar as entregas resultados DevOps (status = Concluído) Atualizações no Azure DevOps conforme o combinado Identi ca áreas envolvidas Atividades Sta Plan Protótipo Scrum, GP alguem que irá Levantamento de escopo escopo cópia para: Negócio, Solution esperadas Reforçar benefícios e Registro no CRM como Checkpoints semanais com Validar qualidade técnica e (Delivery, Studios, Responsabilidade Líder Responsabilidades gerais + Mudança de status de POC puxar as ações) Ações obrigatórias: técnico necessário de cada Cita o número da POC original no Center, Delivery, VMO). Apresentar cronograma aprendizados \"POC/POT/Prototipo) Concluída\" Negócio + Solution Center + aderência aos objetivos Laboratórios). responsável: (VMO decide e formaliza aprovação para: Aprovado POT nição de Roadmap Cadastrar nova oportunidade área envolvida. campo de vínculo (Nº POT ou Con rmação do modelo de detalhado Encaminhar próximos Encaminhamento para VMO + GOV (se necessário) Identi car aprendizados e Nomeação formal de quem será o GP desse ou Reprovado DEMO nição de entregaveis no CRM com tipo = Estimativa de esforço observação) custeio validado: Reforçar os responsáveis por passos (fechamento faturamento (se aplicável) Alerta de desvios no escopo, gaps (se aplicável) CATÁLOGO DE ENTREGÁVEIS: responsável pela entrega investimento) O VMO determina quem Estudo de viabilidade Coleta de aceite formal do POC/POT/Protótipo (horas/dias) por per Solution Center cria o novo PW • Investimento Foursys entregas e pontos de contato do projeto, contrato, NPS interno (com o cliente ou prazo ou esforço Entregáveis: Modelo abaixo (orquestrador) Datas será o GP que irá cliente Reforçar que o uxo da POC Validação de (proposta completo) (necessita de aprovação) Cada POC/POT deve possuir etc.) entre áreas envolvidas) Checklist de validação Objetivos orquestrar todas as CATÁLOGO DE ***De nição da cláusula de vai gerar os insumos para capacidade/disponibilidade Utiizar a documentação e entregáveis Autorização para início da um canal/chat separado e Entregáveis: Documentação para reuso (caso Entregáveis (mínimos por tipo): Ajustes nais (se aplicável) ESTIMATIVA: entregas (sendo algo curto ENTREGÁVEIS: cobrança*** (antecipada ou eventual proposta ao nal para atendimento. da POC como insumo o cial do projeto execução. exclusivo para comunicação, PPT de apresentação tenha sido reutilizável ou Artefato principal da entrega OK para apresentação ao Estimativa pré- aprovada de valor OBS: VMO deve seguir o mesmo e com muita estratégia a Modelo abaixo vinculada à não contratação) Liberação do orçamento (quando independente de canais Evidências de institucional) (Protótipo, Código, Documento, cliente uxo de um projeto. ser seguida) Lab CONDICIONAIS: Incorporação do valor da aplicável) abertos para a proposta maior execução Registro no BI de investimento e Relatório etc.) Validação do escopo ESTIMATIVA: ENTREGÁVEIS: Design POC na proposta completa Registro da aprovação no CRM ou o cliente. Registro no CRM aprendizado (se for investimento Evidências de testes (quando entregue vs o dossiê original OBS: para AUT: Criou o P ou POT Estimativa pré- aprovada Proposta formatada Arquitetura e/ou Azure da Foursys) Aprovação formal por e- mail houver) com esse modelo de entraga, de valor Cláusula de cobrança destacada Automação deve ser registrada no CRM. Entregáveis obrigatórios: ENTRGÁVEIS: Documento de lições aprendidas Documentação técnica Importante: cria automaticamente o card na mail/documento de aceite do Link cruzado entre POC e proposta Ata da reunião A aprovação deve ser acompanhada de orientações sobre: registrado no repositório de (Swagger, Arquitetura... etc.) \"Gestão de Pré vendas Team\" • Ponto de contato para follow- cliente CATÁLOGO DE ENTREGÁVEIS: Apontamento no Azure (início conhecimento da Foursys OBSERVAÇÕES ORG: CRM PPT de apresentação (resumo • Limites ou restrições (ex: orçamento máximo ou esforço em horas) Modelo abaixo da sprint ou board) deve conter modelo de da entrega com Envia e- mail Reprova e retorna para entrega solicitado Solicitante interno objetivos/resultados) mail de CASO 3: A Foursys irá Quali caçã Cabe Preenchimento do PW recebido pelo Comercial/Solution com ESTIMATIVA: relacionar e entender Relacionamento No GO NÃO solicitação FIM (POC/POT/Protótipo), pois investir (risco o GOV ajustes? + Proposta Comercial cliente com observações. melhor com Cliente para GOV Consolidação da estimativa calculado) isso afeta todas as etapas declínio total com base nas futuras. RESPONSÁVEL: contribuições das áreas RESPONSÁVEL: Governança Seria interessante de nir RESPONSÁVEL: Solution center Área de Governança acionadas. RELACIONADAS: Negócio + Solution Center + Área designada (Delivery, se existe um template RELACIONADAS: Negócio + Área designada (Delivery, Studio, Parceiro...) + VMO mínimo de cadastro no Studio, Parceiro...) CASO 2: Cliente era ENTREGÁVEIS DE GOV: CASO 1: Custeio foi da área CASO 3: Foursys investiu no APROVAÇÃO : Go ou No go responsável pelo pagamento CRM , para padronizar o CATÁLOGO DE ENTREGÁVEIS: com orçamento próprio risco da POC (antecipado ou Documento ou e- mail com justi cativa Regras: input inicial. Planilha de custo (PW) condicionado) formal da reprovação. ORÇAMENTO - Consideramos que as atuações de Pré- vendas estão Preenchimento de dossiê de investimento de risco Indicação objetiva dos pontos que precisam atreladas ao orçamento para esse modelo de investimento (Valor Alinhamento com lideranças sobre viabilidade e RESPONSÁVEL: Negócio RESPONSÁVEL: Negócio RESPONSÁVEL: Negócio Comercial: ser corrigidos (ex: escopo mal de nido, Anual) - Planejamento e Controle impacto estratégico Criar a POT e a P SIM estimativa inconsistente, ausência de CLIENTE - Consideramos que o Cliente seja estratégico com metas e Análise de risco e retorno (ROI estimado, esforço CÓPIA PARA: Solution Center + VMO + GOV + Área CÓPIA PARA: Solution Center + CÓPIA PARA: Solution Center + VMO + GOV + Área (cotação) - utilizar o justi cativa de investimento). oportuniaddes previamente identi cadas e que o valor possa ser previsto, visibilidade de conversão) designada (Delivery, Studio...) VMO + GOV + Área designada designada (Delivery, Studio...) check de (Homologação Direcionamento claro: coberto - Demandante nição de equipe (sempre ter um orquestrador; (Delivery, Studio...) Rate Card) • Reavaliar proposta? OPORTUNIDADE - Consideramos que existe uma continuidade e PO, Scrum, GP alguem que irá puxar as ações) Ações obrigatórias: Ações obrigatórias: Status : Proposta • Voltar ao cliente? uma oportuniadde previamente identi cada com objetivos e nição de Roadmap 1. Registrar o uso do orçamento como “encerrado sem Ações recomendadas: Modelo de entrega : • Solicitar revisão técnica? previsão de valor - Demandante nição de entregaveis conversão” 1. Registrar aprendizado no BI 1. Veri car se a cláusula condicional de cobrança foi Projeto PORTFÓLIO - Consideramos que o Tema esteja dentro do repertório ENTREGÁVEIS PARA GOV: 2. Justi car o gasto internamente (pode virar KPI de de investimentos assinada ou aceita por e- mail de portfólio Foursys ou um tema que podemos considerar a Dossiê de risco Reprovação formal por e- mail deve ser ciência da área) 2. Atualizar indicadores de 2. Acionar o P&C para emissão da cobrança (Ações Incluir descrição do CRM registrada no CRM. incrementar - Demandante Mapeamento de impacto esperado 3. Atualizar planilha de alçada e replanejamento conversão de POC projeto no CRM para essa ação) QUALIFICAÇÃO: Planilha de custos orçamentário 3. Identi car motivos da não 3. Encaminhar evidências da entrega realizada ao Modelo de pré- vendas: Entregáveis: conversão junto ao Comercial cliente (PPT + artefato + ata de apresentação) Protótipo, POC, POT, DEMO, Estudo de viabilidade Registro de encerramento e uso da verba Entregáveis: ESTIMATIVA: Avaliação da área sobre aprendizado ou Entrada no relatório de “POCs Entregáveis: Estimativa pré- aprovada de valor reaproveitamento do material sem conversão” mail com: Comunicação à Governança para controle de Análise de retorno e Responsabilidade Comercial orçamento visibilidade (cliente, Nome do cliente oportunidade, aprendizado Valor acordado OBS: (Caso necessite de ajuste de orçamento entre técnico) Comprovação da entrega áreas) Registro no CRM \"POC entregue, não contratada – P&C é responsável por fazer os ajustes cobrança em aberto\" orçamentários do budget entre áreas. NPS (se aplicável) para fechamento Nesse caso de merge entre custos de areas o VMO deve ser orquestrador dos ajustes orçamentários."
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "tc-0",
+            "label": "Aprova a execução da Criação do CASO 1: A área possui Preenchimento do PW Quali caçã entrega e autoriza o início projeto no orçamento próprio + Proposta Comercial o Área do planejamento portal Validado operacional. xo do PMO ebrado. O senho foi dado com RESPONSÁVEL: Área designada servações RESPONSÁVEL: VMO CATÁLOGO DE ENTREGÁVEIS: RESPONSÁVEL: Área designada RESPONSÁVEL: Solution center Área valida PW, equipe, roadmap e entregáveis RELACIONADAS: Área designada (Delivery, Caso a estimativa esteja inconsistente, solicita Regras: RELACIONADAS: Negócio + Área Studio, Parceiro...) ajustes antes do “Go”. O orçamento disponível designada (Delivery, Studio, ENTREGÁVEIS DA AREA: refere- se a esforço e Parceiro...) NO GO PREMISSAS: Aprovação formal via e- mail (com cópia para: capacidade CATÁLOGO DE ENTREGÁVEIS: Criar o projeto no portal usando o Negócio, Solution Center, Delivery, VMO). (equipe/orçamento anual) já Planilha de custo (PW) SIM já existe orçamento da propria area. Con rmação do modelo de custeio validado: proposta no previstos no planejamento nição de equipe (sempre CRM • ORÇAMENTO DA AREA estratégico daquela área; ter um orquestrador; PO, Responsabilidade Area Autorização para início da execução. Se a área não tiver recursos ou Scrum, GP alguém que irá designada Registro da aprovação no CRM e/ou Azure não considerar estratégico, puxar as ações) RESPONSÁVEL: Negócios deve escalar à Governança nição de Roadmap Atualização do AZURE quando houver transferência nição de entregaveis Reprova e retorna para RELACIONADAS: Solution center + Cabe de orçamento entre áreas: Comercial/Solution com Alçada local aprovada Área designada (Delivery, Studio, Atividades ajustes? observações. VMO organiza o Quando identi cado ajuste SIM Parceiro...) + VMO Responsabilidades replanejamento orçamentário necessário, Datas orçamentário e validação Solution Center aciona o VMO Ações obrigatórias: Objetivos RESPONSÁVEL: Área designada com Planejamento & para replanejamento formal Identi car e relacionar a POC ENTREGÁVEIS: Controle à oportunidade/proposta Documento ou e- mail com justi cativa formal da Formalização deve ocorrer ENTREGÁVEIS: mail para GOV caso tenham ajustes existente no CRM reprovação. como se fosse um projeto Planilha de custo Aproveitar o contexto da Indicação objetiva dos pontos que precisam ser normal , com PW, centros de Justi cativa oportunidade como input para Realização de Não corrigidos (quando uma área recusar executar custos de nidos e Alçada local aprovada A solicitação de ajuste quali cação uma POC/POT/Prototipo usando seu próprio POC/POT/Protótipo/Vi Não acompanhamento no BI. Atualizar o CRM antes de abilidade está orçamento, deverá formalizar o motivo da INICIO seguir para vinculada a uma SIM recusa SIM oportunidade/propost estimativa/investimento Abertura da Preciso acionar Quem vai CASO 2: O cliente namento Aceite formal Aciona a area Preenchimento do PW Ex: “Fora da estratégia atual”; a já existente no CRM? Sim demanda no alguma outra custear a pagará (antecipado ou Fluxo da POC segue com Cliente do Cliente adicional + Proposta Comercial “Falta de recursos”; CRM área? entrega? condicional) independente, mas com Envia e- mail “Capacidade produtiva indisponível”. Aprova a execução da Continuaçã Validação recebido pelo Apresentação ao Encerramento Formal Compliance do vínculo formal no CRM. Fluxo de entrega Reunião de alinhamento Compliance Execução Técnica + Fluxo de Reuniões de Não NÃO Sim entrega e autoriza o início Direcionamento claro: o para Ajustes ? Interna da Kicko da Entrega cliente Cliente da demanda Ajustes ? proposta ecossistema RESPONSÁVEL: Negócios NÃO RESPONSÁVEL: Solution center RESPONSÁVEL: Solution da area designada para de nições VMO - criação do projeto entrega da área designada acompanhamento RESPONSÁVEL: Negócios do planejamento RESPONSÁVEL: Solution center proposta? Entrega • Reavaliar proposta? solicitando a center operacional. proposta • Voltar ao cliente? RELACIONADAS: Solution RELACIONADAS: Negócio + Área RELACIONADAS: Solution RELACIONADAS: Negócio + Área • Solicitar revisão técnica? center + Área designada designada (Delivery, Studio, RELACIONADAS: Negócio + RESPONSÁVEL: Negócio RESPONSÁVEL: Governança RESPONSÁVEL: Solution Center RESPONSÁVEL: Área Center + Área designada RESPONSÁVEL: Área designada ainda não há RESPONSÁVEL: Área designada RESPONSÁVEL: Área designada RESPONSÁVEL: Negócio designada (Delivery, Studio, RESPONSÁVEL: VMO Não Responsável: VMO Responsável: VMO (Delivery, Studio, Parceiro...) proposta Área designada (Delivery, CATÁLOGO DE ENTREGÁVEIS: designada (Delivery, (Delivery, Studio, Parceiro...) (Delivery, Studio...) (Delivery, Studio...) (Delivery, Studio...) Parceiro...) Parceiro...) Studio, Parceiro...) CÓPIA PARA: Solution Center + VMO + GOV Governança apenas valida — não RELACIONADAS: Área designada Studio...) RELACIONADAS: Negócio + Solution CÓPIA PARA: Solution Center + RELACIONADAS: Cliente + RELACIONADAS: Negócio + ENTREGÁVEIS: CATÁLOGO DE ENTREGÁVEIS: + Área designada (Delivery, Studio...) recalcula (Delivery, Studio, Parceiro...) RELACIONADAS: Negócio + Envio da Proposta Comercial Center + VMO + GOV RELACIONADAS: Negócio + RELACIONADAS: Negócio + VMO + GOV + Área designada Recebe demanda e quali ca. Negócio + Solution Center + Área Solution Center + Área designada Criar o Projeto Cadastra uma nova Planilha de custo (PW) RESPONSÁVEL: Negócios Envio de solicitação formal de Caso a estimativa esteja Solution Center + VMO + para o cliente com solicitação Entregáveis obrigatórios: Solution Center + VMO + GOV Solution Center + VMO + GOV (Delivery, Studio...) designada (Delivery, Studio...) (Delivery, Studio, Parceiro...) GOV Lançamento deve ser oportunidade no CRM. Construção de proposta apoio às áreas envolvidas. PREMISSAS: inconsistente, solicita ajustes OBJETIVOS: GOV de aprovação dos termos POC marcada como Concluída e QUALIFICAÇÃO: realizado na atividade\" POC\" comercial RELACIONADAS: Solution center + (TBD: Solicitação de demanda) Comercial cria nova oportunidade no antes do “Go”. Alinhar o escopo nal Objetivos: Aproveitada no CRM Controles padrão (independente Objetivos: Inicia a atividade preparatória: SLA: Semanal até nal da atuação ENTREGÁVEIS: Modelo de entrega : (TBD) QUALIFICAÇÃO: nição de equipe (sempre Área designada (Delivery, Studio, CRM com a entrega completa ENTREGÁVEIS DE GOV: aprovado Apresentar os Atualização nal do Azure da área): Garantir que a entrega está ne escopo preliminar (Healthcheck) Atualização do AZURE Cria o card no Azure Modelo de pré- vendas: ter um orquestrador; PO, Parceiro...) + VMO QUALIFICAÇÃO: PMO cria o projeto em Azure com novo Aprovação formal via e- mail (com Relembrar as entregas resultados DevOps (status = Concluído) Atualizações no Azure DevOps conforme o combinado Identi ca áreas envolvidas Atividades Sta Plan Protótipo Scrum, GP alguem que irá Levantamento de escopo escopo cópia para: Negócio, Solution esperadas Reforçar benefícios e Registro no CRM como Checkpoints semanais com Validar qualidade técnica e (Delivery, Studios, Responsabilidade Líder Responsabilidades gerais + Mudança de status de POC puxar as ações) Ações obrigatórias: técnico necessário de cada Cita o número da POC original no Center, Delivery, VMO). Apresentar cronograma aprendizados \"POC/POT/Prototipo) Concluída\" Negócio + Solution Center + aderência aos objetivos Laboratórios). responsável: (VMO decide e formaliza aprovação para: Aprovado POT nição de Roadmap Cadastrar nova oportunidade área envolvida. campo de vínculo (Nº POT ou Con rmação do modelo de detalhado Encaminhar próximos Encaminhamento para VMO + GOV (se necessário) Identi car aprendizados e Nomeação formal de quem será o GP desse ou Reprovado DEMO nição de entregaveis no CRM com tipo = Estimativa de esforço observação) custeio validado: Reforçar os responsáveis por passos (fechamento faturamento (se aplicável) Alerta de desvios no escopo, gaps (se aplicável) CATÁLOGO DE ENTREGÁVEIS: responsável pela entrega investimento) O VMO determina quem Estudo de viabilidade Coleta de aceite formal do POC/POT/Protótipo (horas/dias) por per Solution Center cria o novo PW • Investimento Foursys entregas e pontos de contato do projeto, contrato, NPS interno (com o cliente ou prazo ou esforço Entregáveis: Modelo abaixo (orquestrador) Datas será o GP que irá cliente Reforçar que o uxo da POC Validação de (proposta completo) (necessita de aprovação) Cada POC/POT deve possuir etc.) entre áreas envolvidas) Checklist de validação Objetivos orquestrar todas as CATÁLOGO DE ***De nição da cláusula de vai gerar os insumos para capacidade/disponibilidade Utiizar a documentação e entregáveis Autorização para início da um canal/chat separado e Entregáveis: Documentação para reuso (caso Entregáveis (mínimos por tipo): Ajustes nais (se aplicável) ESTIMATIVA: entregas (sendo algo curto ENTREGÁVEIS: cobrança*** (antecipada ou eventual proposta ao nal para atendimento. da POC como insumo o cial do projeto execução. exclusivo para comunicação, PPT de apresentação tenha sido reutilizável ou Artefato principal da entrega OK para apresentação ao Estimativa pré- aprovada de valor OBS: VMO deve seguir o mesmo e com muita estratégia a Modelo abaixo vinculada à não contratação) Liberação do orçamento (quando independente de canais Evidências de institucional) (Protótipo, Código, Documento, cliente uxo de um projeto. ser seguida) Lab CONDICIONAIS: Incorporação do valor da aplicável) abertos para a proposta maior execução Registro no BI de investimento e Relatório etc.) Validação do escopo ESTIMATIVA: ENTREGÁVEIS: Design POC na proposta completa Registro da aprovação no CRM ou o cliente. Registro no CRM aprendizado (se for investimento Evidências de testes (quando entregue vs o dossiê original OBS: para AUT: Criou o P ou POT Estimativa pré- aprovada Proposta formatada Arquitetura e/ou Azure da Foursys) Aprovação formal por e- mail houver) com esse modelo de entraga, de valor Cláusula de cobrança destacada Automação deve ser registrada no CRM. Entregáveis obrigatórios: ENTRGÁVEIS: Documento de lições aprendidas Documentação técnica Importante: cria automaticamente o card na mail/documento de aceite do Link cruzado entre POC e proposta Ata da reunião A aprovação deve ser acompanhada de orientações sobre: registrado no repositório de (Swagger, Arquitetura... etc.) \"Gestão de Pré vendas Team\" • Ponto de contato para follow- cliente CATÁLOGO DE ENTREGÁVEIS: Apontamento no Azure (início conhecimento da Foursys OBSERVAÇÕES ORG: CRM PPT de apresentação (resumo • Limites ou restrições (ex: orçamento máximo ou esforço em horas) Modelo abaixo da sprint ou board) deve conter modelo de da entrega com Envia e- mail Reprova e retorna para entrega solicitado Solicitante interno objetivos/resultados) mail de CASO 3: A Foursys irá Quali caçã Cabe Preenchimento do PW recebido pelo Comercial/Solution com ESTIMATIVA: relacionar e entender Relacionamento No GO NÃO solicitação FIM (POC/POT/Protótipo), pois investir (risco o GOV ajustes? + Proposta Comercial cliente com observações. melhor com Cliente para GOV Consolidação da estimativa calculado) isso afeta todas as etapas declínio total com base nas futuras. RESPONSÁVEL: contribuições das áreas RESPONSÁVEL: Governança Seria interessante de nir RESPONSÁVEL: Solution center Área de Governança acionadas. RELACIONADAS: Negócio + Solution Center + Área designada (Delivery, se existe um template RELACIONADAS: Negócio + Área designada (Delivery, Studio, Parceiro...) + VMO mínimo de cadastro no Studio, Parceiro...) CASO 2: Cliente era ENTREGÁVEIS DE GOV: CASO 1: Custeio foi da área CASO 3: Foursys investiu no APROVAÇÃO : Go ou No go responsável pelo pagamento CRM , para padronizar o CATÁLOGO DE ENTREGÁVEIS: com orçamento próprio risco da POC (antecipado ou Documento ou e- mail com justi cativa Regras: input inicial. Planilha de custo (PW) condicionado) formal da reprovação. ORÇAMENTO - Consideramos que as atuações de Pré- vendas estão Preenchimento de dossiê de investimento de risco Indicação objetiva dos pontos que precisam atreladas ao orçamento para esse modelo de investimento (Valor Alinhamento com lideranças sobre viabilidade e RESPONSÁVEL: Negócio RESPONSÁVEL: Negócio RESPONSÁVEL: Negócio Comercial: ser corrigidos (ex: escopo mal de nido, Anual) - Planejamento e Controle impacto estratégico Criar a POT e a P SIM estimativa inconsistente, ausência de CLIENTE - Consideramos que o Cliente seja estratégico com metas e Análise de risco e retorno (ROI estimado, esforço CÓPIA PARA: Solution Center + VMO + GOV + Área CÓPIA PARA: Solution Center + CÓPIA PARA: Solution Center + VMO + GOV + Área (cotação) - utilizar o justi cativa de investimento). oportuniaddes previamente identi cadas e que o valor possa ser previsto, visibilidade de conversão) designada (Delivery, Studio...) VMO + GOV + Área designada designada (Delivery, Studio...) check de (Homologação Direcionamento claro: coberto - Demandante nição de equipe (sempre ter um orquestrador; (Delivery, Studio...) Rate Card) • Reavaliar proposta? OPORTUNIDADE - Consideramos que existe uma continuidade e PO, Scrum, GP alguem que irá puxar as ações) Ações obrigatórias: Ações obrigatórias: Status : Proposta • Voltar ao cliente? uma oportuniadde previamente identi cada com objetivos e nição de Roadmap 1. Registrar o uso do orçamento como “encerrado sem Ações recomendadas: Modelo de entrega : • Solicitar revisão técnica? previsão de valor - Demandante nição de entregaveis conversão” 1. Registrar aprendizado no BI 1. Veri car se a cláusula condicional de cobrança foi Projeto PORTFÓLIO - Consideramos que o Tema esteja dentro do repertório ENTREGÁVEIS PARA GOV: 2. Justi car o gasto internamente (pode virar KPI de de investimentos assinada ou aceita por e- mail de portfólio Foursys ou um tema que podemos considerar a Dossiê de risco Reprovação formal por e- mail deve ser ciência da área) 2. Atualizar indicadores de 2. Acionar o P&C para emissão da cobrança (Ações Incluir descrição do CRM registrada no CRM. incrementar - Demandante Mapeamento de impacto esperado 3. Atualizar planilha de alçada e replanejamento conversão de POC projeto no CRM para essa ação) QUALIFICAÇÃO: Planilha de custos orçamentário 3. Identi car motivos da não 3. Encaminhar evidências da entrega realizada ao Modelo de pré- vendas: Entregáveis: conversão junto ao Comercial cliente (PPT + artefato + ata de apresentação) Protótipo, POC, POT, DEMO, Estudo de viabilidade Registro de encerramento e uso da verba Entregáveis: ESTIMATIVA: Avaliação da área sobre aprendizado ou Entrada no relatório de “POCs Entregáveis: Estimativa pré- aprovada de valor reaproveitamento do material sem conversão” mail com: Comunicação à Governança para controle de Análise de retorno e Responsabilidade Comercial orçamento visibilidade (cliente, Nome do cliente oportunidade, aprendizado Valor acordado OBS: (Caso necessite de ajuste de orçamento entre técnico) Comprovação da entrega áreas) Registro no CRM \"POC entregue, não contratada – P&C é responsável por fazer os ajustes cobrança em aberto\" orçamentários do budget entre áreas. NPS (se aplicável) para fechamento Nesse caso de merge entre custos de areas o VMO deve ser orquestrador dos ajustes orçamentários.",
+            "shape": "rectangle",
+            "bbox": {
+              "x": -8.290401218124948,
+              "y": 10.808460470714124,
+              "width": 575.3382928026272,
+              "height": 191.33371365545165
+            }
+          }
+        ],
+        "edges": [],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 1 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "geo-text",
+      "name": "D: geo + text híbrido",
+      "ok": true,
+      "ms": 363,
+      "score": 0.34,
+      "metrics": {
+        "strategy": "geo-text",
+        "nodes": 15,
+        "edges": 14,
+        "labeledNodes": 15,
+        "labelCoverage": 0.02,
+        "rawShapes": 99,
+        "rawLines": 66,
+        "flowTextRuns": 824,
+        "edgeLineRatio": 0.21
+      },
+      "topologyOk": true,
+      "topologyWarnings": 0,
+      "sampleLabels": [
+        "Preenchimento do PW + Proposta Comercial",
+        "Reunião de alinhamento para de nições",
+        "adicional",
+        "orçamento próprio",
+        "Design",
+        "Modelo abaixo",
+        "+ Proposta Comercial",
+        "Solution Center aciona o VMO"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "g-21",
+            "label": "Preenchimento do PW + Proposta Comercial",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 166.8822290465735,
+              "y": 71.8942722044052,
+              "width": 12.663642294054938,
+              "height": 5.091074795953361
+            }
+          },
+          {
+            "id": "g-23",
+            "label": "Reunião de alinhamento para de nições",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 282.11310264528686,
+              "y": 76.0880392296649,
+              "width": 15.378482292346462,
+              "height": 6.408760628968295
+            }
+          },
+          {
+            "id": "x-135",
+            "label": "adicional",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 113.5914557019808,
+              "y": 73.40073146865272,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-137",
+            "label": "orçamento próprio",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 146.13296688202192,
+              "y": 19.159306448712186,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-203",
+            "label": "Design",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 111.86464847868112,
+              "y": 116.81527743471324,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-207",
+            "label": "Modelo abaixo",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 109.1184896867294,
+              "y": 125.62732329954464,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-213",
+            "label": "+ Proposta Comercial",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 161.378136310644,
+              "y": 19.159306448712186,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-233",
+            "label": "Solution Center aciona o VMO",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 163.52349027514177,
+              "y": 54.99767303005356,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-234",
+            "label": "para replanejamento formal",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 163.52349171120423,
+              "y": 56.760082203019834,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-236",
+            "label": "Planilha de custo",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 160.77733793427728,
+              "y": 62.04730972191868,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-567",
+            "label": "portal",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 254.38828672594593,
+              "y": 19.825918600186696,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-569",
+            "label": "RELACIONADAS:",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 252.00929493294558,
+              "y": 29.259359719951647,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-575",
+            "label": "do planejamento",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 216.32454070486042,
+              "y": 19.478777399450905,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-578",
+            "label": "NO GO",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 204.26309128998332,
+              "y": 33.95036500446807,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-589",
+            "label": "rmação do modelo de custeio validado:",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 216.1721207701636,
+              "y": 38.42583287894692,
+              "width": 40,
+              "height": 14
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e-12",
+            "source": "x-135",
+            "target": "x-207"
+          },
+          {
+            "id": "e-13",
+            "source": "x-135",
+            "target": "x-137"
+          },
+          {
+            "id": "e-14",
+            "source": "x-135",
+            "target": "x-203"
+          },
+          {
+            "id": "e-15",
+            "source": "x-137",
+            "target": "x-233"
+          },
+          {
+            "id": "e-18",
+            "source": "g-21",
+            "target": "x-236"
+          },
+          {
+            "id": "e-20",
+            "source": "x-236",
+            "target": "g-23"
+          },
+          {
+            "id": "e-48",
+            "source": "x-567",
+            "target": "g-23"
+          },
+          {
+            "id": "e-49",
+            "source": "x-567",
+            "target": "x-569"
+          },
+          {
+            "id": "e-50",
+            "source": "x-137",
+            "target": "x-213"
+          },
+          {
+            "id": "e-51",
+            "source": "x-213",
+            "target": "x-575"
+          },
+          {
+            "id": "e-52",
+            "source": "x-213",
+            "target": "x-589"
+          },
+          {
+            "id": "e-53",
+            "source": "x-575",
+            "target": "x-578"
+          },
+          {
+            "id": "e-54",
+            "source": "x-575",
+            "target": "x-567"
+          },
+          {
+            "id": "e-64",
+            "source": "x-213",
+            "target": "x-234"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 715 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "vision",
+      "ok": false,
+      "error": "The API version \"5.6.205\" does not match the Worker version \"4.10.38\".",
+      "ms": 3
+    }
+  ]
+}

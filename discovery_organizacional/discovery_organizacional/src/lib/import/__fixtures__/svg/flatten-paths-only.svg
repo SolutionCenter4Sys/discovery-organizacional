@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="500" height="300">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000"/>
+    </marker>
+  </defs>
+  <rect x="40" y="120" width="100" height="50" fill="#fff" stroke="#000"/>
+  <text x="90" y="150" text-anchor="middle">Etapa A</text>
+  <rect x="200" y="120" width="100" height="50" fill="#fff" stroke="#000"/>
+  <text x="250" y="150" text-anchor="middle">Etapa B</text>
+  <rect x="360" y="120" width="100" height="50" fill="#fff" stroke="#000"/>
+  <text x="410" y="150" text-anchor="middle">Etapa C</text>
+  <line x1="140" y1="145" x2="198" y2="145" stroke="#000" marker-end="url(#arrow)"/>
+  <line x1="300" y1="145" x2="358" y2="145" stroke="#000" marker-end="url(#arrow)"/>
+</svg>

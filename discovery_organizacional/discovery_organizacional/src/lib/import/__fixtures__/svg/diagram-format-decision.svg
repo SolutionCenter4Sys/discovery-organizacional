@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000"/>
+    </marker>
+  </defs>
+  <g id="widget-start">
+    <ellipse cx="80" cy="200" rx="50" ry="30" fill="#fff" stroke="#000"/>
+    <text x="80" y="205" text-anchor="middle">Início</text>
+  </g>
+  <g id="widget-decision">
+    <polygon points="300,150 350,200 300,250 250,200" fill="#fff" stroke="#000"/>
+    <text x="300" y="205" text-anchor="middle">Aprovado?</text>
+  </g>
+  <g id="widget-yes">
+    <rect x="450" y="100" width="100" height="50" fill="#fff" stroke="#000"/>
+    <text x="500" y="130" text-anchor="middle">Sim</text>
+  </g>
+  <g id="widget-no">
+    <rect x="450" y="250" width="100" height="50" fill="#fff" stroke="#000"/>
+    <text x="500" y="280" text-anchor="middle">Não</text>
+  </g>
+  <line x1="130" y1="200" x2="248" y2="200" stroke="#000" marker-end="url(#arrow)"/>
+  <line x1="350" y1="175" x2="448" y2="125" stroke="#000" stroke-dasharray="4 2" marker-end="url(#arrow)"/>
+  <text x="390" y="140">Sim</text>
+  <line x1="350" y1="225" x2="448" y2="275" stroke="#000" marker-end="url(#arrow)"/>
+  <text x="390" y="260">Não</text>
+</svg>

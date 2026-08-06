@@ -1,0 +1,229 @@
+{
+  "ok": true,
+  "ms": 10687,
+  "nodes": 12,
+  "edges": 11,
+  "sampleLabels": [
+    "Oportunidade",
+    "Relacionamento com as áreas envolvidas",
+    "Acompanhamento interno das soluções",
+    "Caso da siga viável",
+    "Acompanhamento das soluções com cliente",
+    "Disponibilização de proposta ao cliente",
+    "Gestão de Relacionamento",
+    "Acompanhamento periódico Pós Vendas com clientes em curso",
+    "Compartilhamento de informações relevantes",
+    "No Go",
+    "(vazio)",
+    "(vazio)"
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "label": "Oportunidade",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 77,
+          "y": 292,
+          "width": 108,
+          "height": 54
+        }
+      },
+      {
+        "id": "n2",
+        "label": "Relacionamento com as áreas envolvidas",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 227,
+          "y": 270,
+          "width": 216,
+          "height": 98
+        }
+      },
+      {
+        "id": "n3",
+        "label": "Acompanhamento interno das soluções",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 475,
+          "y": 270,
+          "width": 216,
+          "height": 98
+        }
+      },
+      {
+        "id": "n4",
+        "label": "Caso da siga viável",
+        "shape": "rhombus",
+        "bbox": {
+          "x": 723,
+          "y": 292,
+          "width": 108,
+          "height": 54
+        }
+      },
+      {
+        "id": "n5",
+        "label": "Acompanhamento das soluções com cliente",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 871,
+          "y": 270,
+          "width": 216,
+          "height": 98
+        }
+      },
+      {
+        "id": "n6",
+        "label": "Disponibilização de proposta ao cliente",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1119,
+          "y": 270,
+          "width": 216,
+          "height": 98
+        }
+      },
+      {
+        "id": "n7",
+        "label": "Gestão de Relacionamento",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1367,
+          "y": 270,
+          "width": 216,
+          "height": 98
+        }
+      },
+      {
+        "id": "n8",
+        "label": "Acompanhamento periódico Pós Vendas com clientes em curso",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1615,
+          "y": 270,
+          "width": 216,
+          "height": 98
+        }
+      },
+      {
+        "id": "n9",
+        "label": "Compartilhamento de informações relevantes",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1863,
+          "y": 270,
+          "width": 216,
+          "height": 98
+        }
+      },
+      {
+        "id": "n10",
+        "label": "No Go",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 723,
+          "y": 184,
+          "width": 108,
+          "height": 54
+        }
+      },
+      {
+        "id": "n11",
+        "label": "",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 2111,
+          "y": 184,
+          "width": 108,
+          "height": 54
+        }
+      },
+      {
+        "id": "n12",
+        "label": "",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 2111,
+          "y": 356,
+          "width": 108,
+          "height": 54
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "source": "n1",
+        "target": "n2",
+        "style": "solid"
+      },
+      {
+        "id": "e2",
+        "source": "n2",
+        "target": "n3",
+        "style": "solid"
+      },
+      {
+        "id": "e3",
+        "source": "n3",
+        "target": "n4",
+        "style": "solid"
+      },
+      {
+        "id": "e4",
+        "source": "n4",
+        "target": "n5",
+        "style": "solid"
+      },
+      {
+        "id": "e5",
+        "source": "n5",
+        "target": "n6",
+        "style": "solid"
+      },
+      {
+        "id": "e6",
+        "source": "n6",
+        "target": "n7",
+        "style": "solid"
+      },
+      {
+        "id": "e7",
+        "source": "n7",
+        "target": "n8",
+        "style": "solid"
+      },
+      {
+        "id": "e8",
+        "source": "n8",
+        "target": "n9",
+        "style": "solid"
+      },
+      {
+        "id": "e9",
+        "source": "n4",
+        "target": "n10",
+        "style": "solid"
+      },
+      {
+        "id": "e10",
+        "source": "n9",
+        "target": "n11",
+        "style": "solid"
+      },
+      {
+        "id": "e11",
+        "source": "n9",
+        "target": "n12",
+        "style": "solid"
+      }
+    ],
+    "method": "vision",
+    "warnings": [
+      "Nó n11: label não identificado na imagem",
+      "Nó n12: label não identificado na imagem"
+    ]
+  }
+}

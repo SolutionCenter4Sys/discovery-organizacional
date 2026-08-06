@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000"/>
+    </marker>
+  </defs>
+  <g id="widget-1">
+    <rect x="50" y="150" width="120" height="60" fill="#fff" stroke="#000"/>
+    <text x="110" y="185" text-anchor="middle">Início</text>
+  </g>
+  <g id="widget-2">
+    <rect x="250" y="150" width="120" height="60" fill="#fff" stroke="#000"/>
+    <text x="310" y="185" text-anchor="middle">Processar</text>
+  </g>
+  <g id="widget-3">
+    <rect x="450" y="150" width="120" height="60" fill="#fff" stroke="#000"/>
+    <text x="510" y="185" text-anchor="middle">Fim</text>
+  </g>
+  <line x1="170" y1="180" x2="248" y2="180" stroke="#000" marker-end="url(#arrow)"/>
+  <line x1="370" y1="180" x2="448" y2="180" stroke="#000" marker-end="url(#arrow)"/>
+</svg>

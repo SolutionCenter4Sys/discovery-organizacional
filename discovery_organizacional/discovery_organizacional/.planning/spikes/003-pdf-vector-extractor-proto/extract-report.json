@@ -1,0 +1,51 @@
+{
+  "file": "c:\\Users\\PedroRobertRezende\\Downloads\\003 Negócios (1).pdf",
+  "ok": true,
+  "debug": {
+    "textCount": 219,
+    "rawShapeCount": 13,
+    "rawLineCount": 61,
+    "candidateCount": 13,
+    "viewport": {
+      "width": 568.08002,
+      "height": 181.92
+    }
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "shape-0",
+        "label": "Fluxo de",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 0,
+          "y": -60.26750000000001,
+          "width": 757.79688,
+          "height": 242.1875
+        }
+      },
+      {
+        "id": "shape-1",
+        "label": "Documento Interno",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 0,
+          "y": -2029.08,
+          "width": 6918.0015,
+          "height": 2211
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-0",
+        "source": "shape-0",
+        "target": "shape-1"
+      }
+    ],
+    "method": "svg-parser",
+    "warnings": [
+      "Ruído filtrado: 11 nó(s) órfão(s) removido(s)."
+    ]
+  }
+}

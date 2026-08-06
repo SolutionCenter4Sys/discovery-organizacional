@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <g id="widget-card">
+    <rect x="50" y="40" width="300" height="120" fill="#fff" stroke="#000"/>
+    <foreignObject x="60" y="50" width="280" height="100">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <strong>Validar documento</strong><br/>
+        <strong>RESPONS&#225;VEL:</strong> Maria Santos<br/>
+        <strong>SISTEMAS RELACIONADAS:</strong> SAP, Excel<br/>
+      </div>
+    </foreignObject>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+---
+description: Fluxograma AS-IS — invariantes críticos (docs completos em .cursor/docs)
+globs:
+  - src/components/processes/flowchart/**
+  - src/lib/agents/**
+  - src/lib/mermaid-bpm.ts
+  - src/lib/flowchart/**
+  - src/lib/miro/**
+  - src/lib/db/flowchart-queries.ts
+  - src/lib/db/flow-comments-queries.ts
+  - src/lib/db/flow-lanes-queries.ts
+  - src/app/api/processes/*/flowchart/**
+  - src/app/api/miro/**
+alwaysApply: false
+---
+
+# Fluxograma AS-IS — Invariantes
+
+**Docs completos:**
+- UI: `.cursor/docs/components/flowchart-ui.md`
+- API: `.cursor/docs/api/flowchart-endpoints.md`
+- DB: `.cursor/docs/lib/db/flowchart-queries.md`
+- Agentes: `.cursor/docs/lib/agents/flowchart-pipeline.md`
+- Hooks: `.cursor/docs/hooks/flowchart-hooks.md`
+
+## Human-first
+
+Editor React Flow **sempre** acessível. IA é opt-in — nunca bloqueia editar/publicar.
+
+Bootstrap: `POST .../start-blank` — **0 chamadas LLM**.
+
+## Versionamento
+
+- Uma versão **ativa** por processo (`status <> superseded`)
+- SQL **somente** via `flowchart-queries.ts` (`appendFlowchartVersion`, `updateActiveFlowchart`)
+- Autosave: `expected_generation` → `StaleGenerationError` = 409
+
+## Representação dual
+
+- **`reactflow_json`** canônico na edição
+- **`mermaid_definition`** derivado via `reactFlowToMermaid` — sempre `flowchart LR`
+
+## Estados IA (metadados, não bloqueiam editor)
+
+`approved` (default) · `insufficient` · `coherent` · `reviewing` · `superseded`
+
+## BPM
+
+Formas e linter: `src/lib/mermaid-bpm.ts` — `lintBpmConventions`, `validateMermaidLR`.
+
+## Import visual / Miro
+
+Mesmo normalizer `ImportGraph` → `graphToReactFlow`. Ver `.cursor/docs/lib/import/`.

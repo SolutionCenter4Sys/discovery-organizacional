@@ -1,0 +1,47 @@
+{
+  "threeLabeled": {
+    "nodes": [
+      { "id": "start", "label": "Início", "shape": "ellipse" },
+      { "id": "gw", "label": "Prospecção", "shape": "rhombus" },
+      { "id": "a", "label": "Institucional path", "shape": "rectangle" },
+      { "id": "b", "label": "Técnica path", "shape": "rectangle" },
+      { "id": "c", "label": "Entendimento path", "shape": "rectangle" }
+    ],
+    "edges": [
+      { "id": "e0", "source": "start", "target": "gw" },
+      { "id": "e1", "source": "gw", "target": "a", "label": "Institucional" },
+      { "id": "e2", "source": "gw", "target": "b", "label": "Técnica" },
+      { "id": "e3", "source": "gw", "target": "c", "label": "Entendimento" }
+    ]
+  },
+  "oneUnlabeled": {
+    "nodes": [
+      { "id": "start", "label": "Início", "shape": "ellipse" },
+      { "id": "gw", "label": "Prospecção", "shape": "rhombus" },
+      { "id": "a", "label": "A", "shape": "rectangle" },
+      { "id": "b", "label": "B", "shape": "rectangle" },
+      { "id": "c", "label": "C", "shape": "rectangle" }
+    ],
+    "edges": [
+      { "id": "e0", "source": "start", "target": "gw" },
+      { "id": "e1", "source": "gw", "target": "a", "label": "Institucional" },
+      { "id": "e2", "source": "gw", "target": "b", "label": "Técnica" },
+      { "id": "e3", "source": "gw", "target": "c" }
+    ]
+  },
+  "allUnlabeled": {
+    "nodes": [
+      { "id": "start", "label": "Início", "shape": "ellipse" },
+      { "id": "gw", "label": "Prospecção", "shape": "rhombus" },
+      { "id": "a", "label": "A", "shape": "rectangle" },
+      { "id": "b", "label": "B", "shape": "rectangle" },
+      { "id": "c", "label": "C", "shape": "rectangle" }
+    ],
+    "edges": [
+      { "id": "e0", "source": "start", "target": "gw" },
+      { "id": "e1", "source": "gw", "target": "a" },
+      { "id": "e2", "source": "gw", "target": "b" },
+      { "id": "e3", "source": "gw", "target": "c" }
+    ]
+  }
+}

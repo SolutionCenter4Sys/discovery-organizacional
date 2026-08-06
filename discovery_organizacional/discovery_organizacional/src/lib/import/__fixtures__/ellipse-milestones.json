@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    { "id": "m1", "label": "Marco 1", "shape": "ellipse", "bbox": { "x": 0, "y": 0, "width": 80, "height": 80 } },
+    { "id": "act", "label": "Ação", "shape": "rectangle", "bbox": { "x": 120, "y": 0, "width": 140, "height": 50 } },
+    { "id": "m2", "label": "Marco 2", "shape": "ellipse", "bbox": { "x": 300, "y": 0, "width": 80, "height": 80 } },
+    { "id": "m3", "label": "Marco 3", "shape": "ellipse", "bbox": { "x": 420, "y": 0, "width": 80, "height": 80 } }
+  ],
+  "edges": [
+    { "id": "e1", "source": "m1", "target": "act" },
+    { "id": "e2", "source": "act", "target": "m2" },
+    { "id": "e3", "source": "m2", "target": "m3" }
+  ]
+}

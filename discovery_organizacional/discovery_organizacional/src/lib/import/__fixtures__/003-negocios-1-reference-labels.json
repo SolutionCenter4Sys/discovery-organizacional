@@ -1,0 +1,23 @@
+{
+  "source": "Curadoria manual (Claude) — 003 Negócios 1.pdf",
+  "expectedNodeCount": 13,
+  "expectedEdgeCount": 13,
+  "expectedRhombusCount": 2,
+  "mustIncludeLabels": [
+    "Oportunidade",
+    "Posicionamento para as áreas envolvidas",
+    "Acompanhamento interno das soluções",
+    "No Go",
+    "Acompanhamento das soluções com cliente",
+    "Disponibilização de proposta ao cliente",
+    "Gestão de Relacionamento",
+    "Acompanhamento periódico de Pós Venda",
+    "Compartilhamento de informações internamente",
+    "Mantém Fluxo de Prospecção",
+    "Término de relacionamento com cliente"
+  ],
+  "mustNotIncludeLabels": [
+    "Cliente deve ser cadastrado",
+    "URG Central"
+  ]
+}

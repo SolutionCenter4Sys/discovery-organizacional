@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "error": "Right-hand side of 'instanceof' is not an object",
+  "ms": 144739,
+  "nodes": 0,
+  "edges": 0
+}

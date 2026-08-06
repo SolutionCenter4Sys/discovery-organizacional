@@ -1,0 +1,24 @@
+---
+description: Pipeline de documentos — stub apontando para docs completos
+globs:
+  - src/lib/pdf-extract.ts
+  - src/lib/detect-flowchart-format.ts
+  - src/app/api/document-analysis/**
+  - src/components/processes/document-uploader.tsx
+  - src/components/chat/chat-container.tsx
+alwaysApply: false
+---
+
+# Pipeline de Documentos
+
+**Documentação completa:** `.cursor/docs/lib/document-pipeline.md`
+
+## Invariantes (não alterar)
+
+1. Marcador `[FLUXOGRAMA TRANSCRITO — ...]` em `extractImageFlowchart`
+2. Sempre enviar `process_id` em `/api/document-analysis`
+3. `pdf-parse@1.1.1` pinado + `serverExternalPackages`
+4. Upsert `documents` por `(process_id, file_name)`
+5. Agentes usam texto persistido — nunca leem arquivo direto
+
+Leia o doc completo antes de mudar extração, chunking ou rotas de upload.

@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "n-start",
+      "label": "Início",
+      "shape": "ellipse",
+      "bbox": { "x": 40, "y": 120, "width": 80, "height": 48 }
+    },
+    {
+      "id": "n-rect",
+      "label": "Validar solicitação",
+      "shape": "rectangle",
+      "bbox": { "x": 180, "y": 110, "width": 160, "height": 68 }
+    },
+    {
+      "id": "n-rhombus",
+      "label": "Aprovado?",
+      "shape": "rhombus",
+      "bbox": { "x": 400, "y": 100, "width": 120, "height": 88 }
+    },
+    {
+      "id": "n-sticky",
+      "label": "",
+      "shape": "sticky",
+      "bbox": null
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-start-rect",
+      "source": "n-start",
+      "target": "n-rect",
+      "label": null,
+      "style": "solid"
+    },
+    {
+      "id": "e-rect-rhombus",
+      "source": "n-rect",
+      "target": "n-rhombus",
+      "label": null,
+      "style": "solid"
+    },
+    {
+      "id": "e-rhombus-sticky",
+      "source": "n-rhombus",
+      "target": "n-sticky",
+      "label": null,
+      "style": "dashed"
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "file": "c:\\Users\\PedroRobertRezende\\Downloads\\003 Negócios (1).pdf",
+  "pageCount": 1,
+  "metadata": {
+    "title": "tmp-1203-1781727985894.svg",
+    "producer": "Skia/PDF m138",
+    "creator": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+  },
+  "viewport": {
+    "width": 568.08002,
+    "height": 181.92
+  },
+  "operatorCounts": {
+    "transform": 312,
+    "save": 392,
+    "eoClip": 76,
+    "constructPath": 279,
+    "setStrokeRGBColor": 316,
+    "setFillRGBColor": 316,
+    "setGState": 333,
+    "restore": 392,
+    "dependency": 36,
+    "paintImageXObject": 4,
+    "beginMarkedContentProps": 198,
+    "beginText": 189,
+    "setFont": 189,
+    "setTextMatrix": 189,
+    "showText": 2218,
+    "moveText": 2009,
+    "endText": 189,
+    "endMarkedContent": 198,
+    "clip": 27
+  },
+  "pathSamples": [
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    },
+    {
+      "type": "constructPath",
+      "args": {
+        "raw": "unknown"
+      }
+    }
+  ],
+  "textItemCount": 219,
+  "textSamples": [
+    {
+      "str": "[Negócios]_Account Plan e Customer Insight",
+      "x": 173,
+      "y": 171,
+      "width": 65,
+      "height": 3
+    },
+    {
+      "str": "11.2023 | v2.0",
+      "x": 195,
+      "y": 167,
+      "width": 20,
+      "height": 3
+    },
+    {
+      "str": "Documento Interno",
+      "x": 457,
+      "y": 171,
+      "width": 19,
+      "height": 2
+    },
+    {
+      "str": "Account",
+      "x": 21,
+      "y": 94,
+      "width": 6,
+      "height": 1
+    },
+    {
+      "str": "Plan",
+      "x": 22,
+      "y": 91,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "str": "Objetivo Área de Negócio",
+      "x": 148,
+      "y": 78,
+      "width": 14,
+      "height": 1
+    },
+    {
+      "str": "📃",
+      "x": 137,
+      "y": 45,
+      "width": 2,
+      "height": 2
+    },
+    {
+      "str": "Roteiro da Apresentação Institucional para o cliente",
+      "x": 142,
+      "y": 44,
+      "width": 24,
+      "height": 1
+    },
+    {
+      "str": "Personalização da Apresentação quando necessário",
+      "x": 142,
+      "y": 43,
+      "width": 24,
+      "height": 1
+    },
+    {
+      "str": "Objetivos da Foursys com o Cliente",
+      "x": 142,
+      "y": 40,
+      "width": 16,
+      "height": 1
+    },
+    {
+      "str": "Roadmap",
+      "x": 142,
+      "y": 38,
+      "width": 4,
+      "height": 1
+    },
+    {
+      "str": "Fase do Funil : Prospecção",
+      "x": 142,
+      "y": 63,
+      "width": 12,
+      "height": 1
+    },
+    {
+      "str": "5(cinco) Questões para perguntar e alinhar com o Cliente em conversa de qualidade:",
+      "x": 142,
+      "y": 60,
+      "width": 39,
+      "height": 1
+    },
+    {
+      "str": "Qual oportunidade ela tem para crescer?",
+      "x": 142,
+      "y": 57,
+      "width": 19,
+      "height": 1
+    },
+    {
+      "str": "Qual é a prioridade para o cliente atualmente e o Time to Marketing da neecssidade?",
+      "x": 142,
+      "y": 56,
+      "width": 39,
+      "height": 1
+    },
+    {
+      "str": "O que você pretente alcançar nos próximos 12 meses?",
+      "x": 142,
+      "y": 54,
+      "width": 25,
+      "height": 1
+    },
+    {
+      "str": "Qual o seu plano de evolução do negócio?",
+      "x": 142,
+      "y": 53,
+      "width": 19,
+      "height": 1
+    },
+    {
+      "str": "Como ele medirá o sucesso no",
+      "x": 142,
+      "y": 51,
+      "width": 14,
+      "height": 1
+    },
+    {
+      "str": "fi",
+      "x": 157,
+      "y": 51,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "str": "nal do ano?",
+      "x": 157,
+      "y": 51,
+      "width": 5,
+      "height": 1
+    },
+    {
+      "str": "Fase do Funil : Gerar Oportunidade",
+      "x": 265,
+      "y": 64,
+      "width": 16,
+      "height": 1
+    },
+    {
+      "str": "Apresentação de Portfólio e Modelos de Entrega",
+      "x": 265,
+      "y": 63,
+      "width": 22,
+      "height": 1
+    },
+    {
+      "str": "Quais Serviços e Produtos que podemos oferecer que resolvem os problemas ou",
+      "x": 265,
+      "y": 60,
+      "width": 37,
+      "height": 1
+    },
+    {
+      "str": "suportam os objetivos do cliente?",
+      "x": 265,
+      "y": 59,
+      "width": 15,
+      "height": 1
+    },
+    {
+      "str": "Como o cliente pode fazer o melhor uso destes serviços ou produtos? Qual o",
+      "x": 265,
+      "y": 56,
+      "width": 35,
+      "height": 1
+    },
+    {
+      "str": "modelo de entrega?",
+      "x": 265,
+      "y": 55,
+      "width": 9,
+      "height": 1
+    },
+    {
+      "str": "Qual o Link e ROI entre estes serviços e o impacto nos medidores de sucesso?",
+      "x": 265,
+      "y": 52,
+      "width": 36,
+      "height": 1
+    },
+    {
+      "str": "Elaborar Material consultivo para o cliente para mostrar que você está ali para",
+      "x": 265,
+      "y": 49,
+      "width": 36,
+      "height": 1
+    },
+    {
+      "str": "ajudá-",
+      "x": 265,
+      "y": 48,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "str": "lo com sua sabedoria e não apenas para vender algo.",
+      "x": 268,
+      "y": 48,
+      "width": 24,
+      "height": 1
+    }
+  ],
+  "feasibility": {
+    "hasConstructPath": true,
+    "hasRectangle": false,
+    "hasText": true,
+    "hasStroke": false
+  }
+}

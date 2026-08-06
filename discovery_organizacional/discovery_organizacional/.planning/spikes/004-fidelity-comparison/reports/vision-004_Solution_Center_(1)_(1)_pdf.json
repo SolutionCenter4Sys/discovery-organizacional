@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "error": "OPENAI_API_KEY não configurada — não é possível extrair fluxograma da imagem.",
+  "ms": 2344,
+  "nodes": 0,
+  "edges": 0
+}

@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "version": 1,
+    "sourceFile": "003 Negócios 1.pdf",
+    "flowName": "Account Plan",
+    "curatedAt": "2026-06-26T13:31:09.266Z",
+    "curatedBy": "draft-extract",
+    "notes": "Snapshot topológico do golden Account Plan — re-gerar com PDF Account Plan via IMPORT_FIXTURE_PDF_PATH"
+  },
+  "nodes": [
+    {
+      "id": "n0",
+      "label": "Viabilidade e Solução para a Oportunidade",
+      "shape": "rectangle",
+      "bbox": {
+        "x": 2169.1,
+        "y": 360,
+        "width": 320,
+        "height": 160
+      }
+    },
+    {
+      "id": "n1",
+      "label": "Account Plan",
+      "shape": "rectangle",
+      "bbox": {
+        "x": 1154.96,
+        "y": 300,
+        "width": 200,
+        "height": 100
+      }
+    },
+    {
+      "id": "n2",
+      "label": "Qualificação",
+      "shape": "rhombus",
+      "bbox": {
+        "x": 470,
+        "y": 530,
+        "width": 80,
+        "height": 60
+      }
+    },
+    {
+      "id": "n3",
+      "label": "Fluxo de Relacioname nto",
+      "shape": "ellipse",
+      "bbox": {
+        "x": 640,
+        "y": 530,
+        "width": 100,
+        "height": 60
+      }
+    },
+    {
+      "id": "n4",
+      "label": "Gerar uma proposta?",
+      "shape": "rhombus",
+      "bbox": {
+        "x": 2569.1,
+        "y": 400,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "id": "n5",
+      "label": "Account Review",
+      "shape": "ellipse",
+      "bbox": {
+        "x": 2889.1,
+        "y": 400,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "id": "n6",
+      "label": "Ações de Plano de Conta",
+      "shape": "rectangle",
+      "bbox": {
+        "x": 470,
+        "y": 400,
+        "width": 140,
+        "height": 60
+      }
+    },
+    {
+      "id": "n7",
+      "label": "Material",
+      "shape": "rectangle",
+      "bbox": {
+        "x": 640,
+        "y": 400,
+        "width": 140,
+        "height": 60
+      }
+    },
+    {
+      "id": "n8",
+      "label": "Objetivo Área de TI",
+      "shape": "rectangle",
+      "bbox": {
+        "x": 820,
+        "y": 400,
+        "width": 140,
+        "height": 60
+      }
+    },
+    {
+      "id": "n9",
+      "label": "Objetivo Área de Negócio",
+      "shape": "rectangle",
+      "bbox": {
+        "x": 820,
+        "y": 530,
+        "width": 140,
+        "height": 60
+      }
+    },
+    {
+      "id": "n10",
+      "label": "Fluxo de prospecção técnica",
+      "shape": "ellipse",
+      "bbox": {
+        "x": 250,
+        "y": 670,
+        "width": 100,
+        "height": 60
+      }
+    },
+    {
+      "id": "n11",
+      "label": "Material Plano",
+      "shape": "rectangle",
+      "bbox": {
+        "x": 1354.96,
+        "y": 200,
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "id": "n12",
+      "label": "prospecção",
+      "shape": "ellipse",
+      "bbox": {
+        "x": 1554.96,
+        "y": 200,
+        "width": 150,
+        "height": 50
+      }
+    },
+    {
+      "id": "n13",
+      "label": "Fluxo de entendimento oportunidade",
+      "shape": "ellipse",
+      "bbox": {
+        "x": 1554.96,
+        "y": 300,
+        "width": 150,
+        "height": 50
+      }
+    },
+    {
+      "id": "n14",
+      "label": "Fluxo de prospecção institucional",
+      "shape": "ellipse",
+      "bbox": {
+        "x": 1926.1,
+        "y": 180,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "id": "n15",
+      "label": "Crosselling",
+      "shape": "ellipse",
+      "bbox": {
+        "x": 3209.1,
+        "y": 400,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "id": "n16",
+      "label": "Upselling",
+      "shape": "ellipse",
+      "bbox": {
+        "x": 5926.24,
+        "y": 1195,
+        "width": 100,
+        "height": 40
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "source": "n2",
+      "target": "n6",
+      "label": "Não",
+      "style": "solid"
+    },
+    {
+      "id": "e1",
+      "source": "n2",
+      "target": "n3",
+      "label": "Sim",
+      "style": "solid"
+    },
+    {
+      "id": "e2",
+      "source": "n6",
+      "target": "n7",
+      "style": "solid"
+    },
+    {
+      "id": "e3",
+      "source": "n3",
+      "target": "n8",
+      "style": "solid"
+    },
+    {
+      "id": "e4",
+      "source": "n3",
+      "target": "n9",
+      "style": "solid"
+    },
+    {
+      "id": "e5",
+      "source": "n8",
+      "target": "n1",
+      "style": "solid"
+    },
+    {
+      "id": "e6",
+      "source": "n9",
+      "target": "n1",
+      "style": "solid"
+    },
+    {
+      "id": "e7",
+      "source": "n1",
+      "target": "n11",
+      "style": "solid"
+    },
+    {
+      "id": "e8",
+      "source": "n14",
+      "target": "n0",
+      "style": "solid"
+    },
+    {
+      "id": "e9",
+      "source": "n10",
+      "target": "n0",
+      "style": "solid"
+    },
+    {
+      "id": "e10",
+      "source": "n13",
+      "target": "n0",
+      "style": "solid"
+    },
+    {
+      "id": "e11",
+      "source": "n0",
+      "target": "n4",
+      "style": "solid"
+    },
+    {
+      "id": "e12",
+      "source": "n4",
+      "target": "n5",
+      "label": "Sim",
+      "style": "solid"
+    },
+    {
+      "id": "e13",
+      "source": "n4",
+      "target": "n0",
+      "label": "Não",
+      "style": "solid"
+    },
+    {
+      "id": "e14",
+      "source": "n5",
+      "target": "n15",
+      "style": "solid"
+    }
+  ],
+  "method": "pdf-fusion",
+  "warnings": []
+}

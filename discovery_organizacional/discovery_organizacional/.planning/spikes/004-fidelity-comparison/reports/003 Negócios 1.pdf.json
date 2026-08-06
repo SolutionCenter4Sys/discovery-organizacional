@@ -1,0 +1,530 @@
+{
+  "file": "003 Negócios 1.pdf",
+  "context": {
+    "flowTexts": 121,
+    "rawShapes": 27,
+    "rawLines": 21,
+    "expectedNodes": 30
+  },
+  "strategies": [
+    {
+      "id": "rect19-only",
+      "name": "A: rect19 (baseline spike 003)",
+      "ok": true,
+      "ms": 247,
+      "score": 0.21,
+      "metrics": {
+        "strategy": "rect19-only",
+        "nodes": 2,
+        "edges": 2,
+        "labeledNodes": 2,
+        "labelCoverage": 0.02,
+        "rawShapes": 27,
+        "rawLines": 21,
+        "flowTextRuns": 121,
+        "edgeLineRatio": 0.1
+      },
+      "topologyOk": true,
+      "topologyWarnings": 0,
+      "sampleLabels": [
+        "PMO/Delivery encaminham para o cliente",
+        "Documento Interno"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "shape-0",
+            "label": "PMO/Delivery encaminham para o cliente",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 0,
+              "y": -60.68938,
+              "width": 757.79688,
+              "height": 242.60938
+            }
+          },
+          {
+            "id": "shape-1",
+            "label": "Documento Interno",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 0,
+              "y": -1403.9456,
+              "width": 4953.2583,
+              "height": 1585.8656
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge-0",
+            "source": "shape-0",
+            "target": "shape-1"
+          },
+          {
+            "id": "edge-1",
+            "source": "shape-0",
+            "target": "shape-1"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": []
+      }
+    },
+    {
+      "id": "bezier-ctm",
+      "name": "B: bezier + CTM",
+      "ok": true,
+      "ms": 181,
+      "score": 0.54,
+      "metrics": {
+        "strategy": "bezier-ctm",
+        "nodes": 13,
+        "edges": 12,
+        "labeledNodes": 9,
+        "labelCoverage": 0.1,
+        "rawShapes": 27,
+        "rawLines": 21,
+        "flowTextRuns": 121,
+        "edgeLineRatio": 0.57
+      },
+      "topologyOk": true,
+      "topologyWarnings": 0,
+      "sampleLabels": [
+        "Oportunidade",
+        "Posicionamento para as áreas envolvidas",
+        "Acompanhamento interno das soluções",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "PMO/Delivery encaminham para o cliente Acompanhamento periódico de Pós Venda (serviços em curso)",
+        "(vazio)",
+        "No Go"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "n-1",
+            "label": "Oportunidade",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 10.427793645508581,
+              "y": 83.4140821244131,
+              "width": 10.76495133838854,
+              "height": 10.779392168742845
+            }
+          },
+          {
+            "id": "n-2",
+            "label": "Posicionamento para as áreas envolvidas",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 52.5140738119135,
+              "y": 84.0826644965555,
+              "width": 29.96921463437578,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "n-3",
+            "label": "Acompanhamento interno das soluções",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 99.9642870348212,
+              "y": 84.0826644965555,
+              "width": 29.969214634375774,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "n-4",
+            "label": "Disponibilização de proposta ao cliente",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 215.70530941227838,
+              "y": 84.0826644965555,
+              "width": 29.96921463437579,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "n-5",
+            "label": "Gestão de Relacionamento",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 269.5697359679272,
+              "y": 84.0826644965555,
+              "width": 29.96921463437576,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "n-6",
+            "label": "PMO/Delivery encaminham para o cliente Acompanhamento periódico de Pós Venda (serviços em curso)",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 341.5365385693103,
+              "y": 83.3464717272302,
+              "width": 42.83508450315077,
+              "height": 10.88992932899329
+            }
+          },
+          {
+            "id": "n-7",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 511.937210669282,
+              "y": 85.1493636521097,
+              "width": 12.394469143077288,
+              "height": 7.308756455852944
+            }
+          },
+          {
+            "id": "n-8",
+            "label": "No Go",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 115.388419192149,
+              "y": 63.4620093557495,
+              "width": 12.39446914307726,
+              "height": 7.308756455852944
+            }
+          },
+          {
+            "id": "n-9",
+            "label": "Acompanhamento das soluções com cliente",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 161.8708828553796,
+              "y": 84.0826644965555,
+              "width": 29.96921463437579,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "n-10",
+            "label": "Compartilhamento de informações internamente",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 422.37067840122097,
+              "y": 83.9925037003122,
+              "width": 29.96921463437576,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "n-11",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 511.937210669282,
+              "y": 122.90505807895569,
+              "width": 12.394469143077288,
+              "height": 7.308756455852951
+            }
+          },
+          {
+            "id": "n-12",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 143.58831450484357,
+              "y": 86.24016218095258,
+              "width": 7.490748627936483,
+              "height": 5.127487723739662
+            }
+          },
+          {
+            "id": "n-13",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 485.32736506571587,
+              "y": 86.24016218095258,
+              "width": 7.490748627936455,
+              "height": 5.127487723739662
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e-0",
+            "source": "n-1",
+            "target": "n-2"
+          },
+          {
+            "id": "e-1",
+            "source": "n-2",
+            "target": "n-3"
+          },
+          {
+            "id": "e-2",
+            "source": "n-4",
+            "target": "n-5"
+          },
+          {
+            "id": "e-3",
+            "source": "n-5",
+            "target": "n-6"
+          },
+          {
+            "id": "e-4",
+            "source": "n-9",
+            "target": "n-4"
+          },
+          {
+            "id": "e-5",
+            "source": "n-6",
+            "target": "n-10"
+          },
+          {
+            "id": "e-6",
+            "source": "n-12",
+            "target": "n-8"
+          },
+          {
+            "id": "e-7",
+            "source": "n-3",
+            "target": "n-12"
+          },
+          {
+            "id": "e-8",
+            "source": "n-12",
+            "target": "n-9"
+          },
+          {
+            "id": "e-9",
+            "source": "n-10",
+            "target": "n-13"
+          },
+          {
+            "id": "e-10",
+            "source": "n-13",
+            "target": "n-7"
+          },
+          {
+            "id": "e-11",
+            "source": "n-13",
+            "target": "n-11"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 1 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "text-cluster",
+      "name": "C: text-cluster",
+      "ok": true,
+      "ms": 185,
+      "score": 0.01,
+      "metrics": {
+        "strategy": "text-cluster",
+        "nodes": 1,
+        "edges": 0,
+        "labeledNodes": 1,
+        "labelCoverage": 0.02,
+        "rawShapes": 27,
+        "rawLines": 21,
+        "flowTextRuns": 121,
+        "edgeLineRatio": 0
+      },
+      "topologyOk": true,
+      "topologyWarnings": 1,
+      "sampleLabels": [
+        "[Negócios]_Relacionamento e acompanhamento pós vendas"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "tc-0",
+            "label": "[Negócios]_Relacionamento e acompanhamento pós vendas",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 206.1983234545695,
+              "y": 7.238713658428566,
+              "width": 139.2311721148552,
+              "height": 20.131641143848277
+            }
+          }
+        ],
+        "edges": [],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 3 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "geo-text",
+      "name": "D: geo + text híbrido",
+      "ok": true,
+      "ms": 173,
+      "score": 0.44,
+      "metrics": {
+        "strategy": "geo-text",
+        "nodes": 8,
+        "edges": 7,
+        "labeledNodes": 8,
+        "labelCoverage": 0.1,
+        "rawShapes": 27,
+        "rawLines": 21,
+        "flowTextRuns": 121,
+        "edgeLineRatio": 0.33
+      },
+      "topologyOk": true,
+      "topologyWarnings": 0,
+      "sampleLabels": [
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "PMO/Delivery encaminham para o cliente Acompanhamento periódico de Pós Venda (serviços em curso)",
+        "Acompanhamento das soluções com cliente",
+        "Compartilhamento de informações internamente",
+        "cado",
+        "Término de relacionamento com cliente (adormecimento)",
+        "Decisão do cliente:"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "g-4",
+            "label": "Disponibilização de proposta ao cliente",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 215.70530941227838,
+              "y": 84.0826644965555,
+              "width": 29.96921463437579,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "g-5",
+            "label": "Gestão de Relacionamento",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 269.5697359679272,
+              "y": 84.0826644965555,
+              "width": 29.96921463437576,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "g-6",
+            "label": "PMO/Delivery encaminham para o cliente Acompanhamento periódico de Pós Venda (serviços em curso)",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 341.5365385693103,
+              "y": 83.3464717272302,
+              "width": 42.83508450315077,
+              "height": 10.88992932899329
+            }
+          },
+          {
+            "id": "g-9",
+            "label": "Acompanhamento das soluções com cliente",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 161.8708828553796,
+              "y": 84.0826644965555,
+              "width": 29.96921463437579,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "g-10",
+            "label": "Compartilhamento de informações internamente",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 422.37067840122097,
+              "y": 83.9925037003122,
+              "width": 29.96921463437576,
+              "height": 9.443780441889047
+            }
+          },
+          {
+            "id": "x-79",
+            "label": "cado",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 445.15369096527144,
+              "y": 107.99688441359629,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-88",
+            "label": "Término de relacionamento com cliente (adormecimento)",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 509.31449861189503,
+              "y": 133.0534110671743,
+              "width": 45.01397954814939,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-94",
+            "label": "Decisão do cliente:",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 512.264564186288,
+              "y": 144.77600448113287,
+              "width": 40,
+              "height": 14
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e-6",
+            "source": "g-4",
+            "target": "g-5"
+          },
+          {
+            "id": "e-7",
+            "source": "g-5",
+            "target": "g-6"
+          },
+          {
+            "id": "e-9",
+            "source": "g-9",
+            "target": "g-4"
+          },
+          {
+            "id": "e-11",
+            "source": "g-6",
+            "target": "g-10"
+          },
+          {
+            "id": "e-13",
+            "source": "x-88",
+            "target": "x-94"
+          },
+          {
+            "id": "e-16",
+            "source": "g-10",
+            "target": "x-79"
+          },
+          {
+            "id": "e-17",
+            "source": "x-79",
+            "target": "x-88"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 104 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "vision",
+      "ok": false,
+      "error": "The API version \"5.6.205\" does not match the Worker version \"4.10.38\".",
+      "ms": 10
+    }
+  ]
+}

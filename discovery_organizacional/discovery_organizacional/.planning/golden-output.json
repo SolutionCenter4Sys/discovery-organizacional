@@ -1,0 +1,322 @@
+{
+  "image": {
+    "width": 3977,
+    "height": 1273
+  },
+  "page": {
+    "width": 568.08,
+    "height": 181.92
+  },
+  "fusion": {
+    "corrected": 4,
+    "matched": 18,
+    "candidates": 104
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "m0",
+        "label": "Account Plan",
+        "type": "event",
+        "bbox": {
+          "x": 100,
+          "y": 400,
+          "width": 100,
+          "height": 60
+        }
+      },
+      {
+        "id": "m1",
+        "label": "Qualificação",
+        "type": "gateway",
+        "bbox": {
+          "x": 300,
+          "y": 400,
+          "width": 80,
+          "height": 80
+        }
+      },
+      {
+        "id": "m2",
+        "label": "Ações de Plano de Conta",
+        "type": "task",
+        "bbox": {
+          "x": 500,
+          "y": 300,
+          "width": 150,
+          "height": 60
+        }
+      },
+      {
+        "id": "m3",
+        "label": "Fluxo de Relacioname nto",
+        "type": "task",
+        "bbox": {
+          "x": 500,
+          "y": 500,
+          "width": 150,
+          "height": 60
+        }
+      },
+      {
+        "id": "m5",
+        "label": "Fluxo de prospecção técnica",
+        "type": "event",
+        "bbox": {
+          "x": 300,
+          "y": 600,
+          "width": 100,
+          "height": 60
+        }
+      },
+      {
+        "id": "m6",
+        "label": "Objetivo Área de TI",
+        "type": "task",
+        "bbox": {
+          "x": 954.96,
+          "y": 200,
+          "width": 150,
+          "height": 50
+        }
+      },
+      {
+        "id": "m7",
+        "label": "Objetivo Área de Negócio",
+        "type": "task",
+        "bbox": {
+          "x": 954.96,
+          "y": 300,
+          "width": 150,
+          "height": 50
+        }
+      },
+      {
+        "id": "m8",
+        "label": "Account Plan por objetivo de negócio",
+        "type": "task",
+        "bbox": {
+          "x": 1254.96,
+          "y": 250,
+          "width": 200,
+          "height": 50
+        }
+      },
+      {
+        "id": "m9",
+        "label": "Material Plano",
+        "type": "task",
+        "bbox": {
+          "x": 1504.96,
+          "y": 150,
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m10",
+        "label": "Fluxo de prospecção institucional",
+        "type": "event",
+        "bbox": {
+          "x": 1754.96,
+          "y": 100,
+          "width": 150,
+          "height": 50
+        }
+      },
+      {
+        "id": "m11",
+        "label": "Fluxo de prospecção técnica",
+        "type": "event",
+        "bbox": {
+          "x": 1754.96,
+          "y": 200,
+          "width": 150,
+          "height": 50
+        }
+      },
+      {
+        "id": "m12",
+        "label": "Fluxo de entendimento oportunidade",
+        "type": "event",
+        "bbox": {
+          "x": 1754.96,
+          "y": 300,
+          "width": 150,
+          "height": 50
+        }
+      },
+      {
+        "id": "m13",
+        "label": "Gerar uma proposta?",
+        "type": "gateway",
+        "bbox": {
+          "x": 1504.96,
+          "y": 250,
+          "width": 50,
+          "height": 50
+        }
+      },
+      {
+        "id": "m14",
+        "label": "Viabilidade e Solução para a Oportunidade",
+        "type": "task",
+        "bbox": {
+          "x": 2149.1,
+          "y": 250,
+          "width": 200,
+          "height": 100
+        }
+      },
+      {
+        "id": "m15",
+        "label": "Account Review",
+        "type": "event",
+        "bbox": {
+          "x": 2549.1,
+          "y": 250,
+          "width": 150,
+          "height": 50
+        }
+      },
+      {
+        "id": "m16",
+        "label": "Upselling",
+        "type": "event",
+        "bbox": {
+          "x": 2749.1,
+          "y": 100,
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "m17",
+        "label": "Crosselling",
+        "type": "event",
+        "bbox": {
+          "x": 2749.1,
+          "y": 300,
+          "width": 100,
+          "height": 50
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e0",
+        "source": "m0",
+        "target": "m1",
+        "label": null
+      },
+      {
+        "id": "e1",
+        "source": "m1",
+        "target": "m2",
+        "label": "Não"
+      },
+      {
+        "id": "e2",
+        "source": "m1",
+        "target": "m3",
+        "label": "Sim"
+      },
+      {
+        "id": "e5",
+        "source": "m1",
+        "target": "m5",
+        "label": "Clientes não existentes"
+      },
+      {
+        "id": "e6",
+        "source": "m6",
+        "target": "m8",
+        "label": null
+      },
+      {
+        "id": "e7",
+        "source": "m7",
+        "target": "m8",
+        "label": null
+      },
+      {
+        "id": "e8",
+        "source": "m8",
+        "target": "m13",
+        "label": null
+      },
+      {
+        "id": "e9",
+        "source": "m13",
+        "target": "m9",
+        "label": "Não"
+      },
+      {
+        "id": "e10",
+        "source": "m13",
+        "target": "m10",
+        "label": "Sim"
+      },
+      {
+        "id": "e11",
+        "source": "m13",
+        "target": "m11",
+        "label": "Sim"
+      },
+      {
+        "id": "e12",
+        "source": "m13",
+        "target": "m12",
+        "label": "Sim"
+      },
+      {
+        "id": "e13",
+        "source": "m10",
+        "target": "m14",
+        "label": null
+      },
+      {
+        "id": "e14",
+        "source": "m11",
+        "target": "m14",
+        "label": null
+      },
+      {
+        "id": "e15",
+        "source": "m12",
+        "target": "m14",
+        "label": null
+      },
+      {
+        "id": "e16",
+        "source": "m14",
+        "target": "m13",
+        "label": null
+      },
+      {
+        "id": "e17",
+        "source": "m13",
+        "target": "m15",
+        "label": "Sim"
+      },
+      {
+        "id": "e18",
+        "source": "m13",
+        "target": "m14",
+        "label": "Não"
+      },
+      {
+        "id": "e19",
+        "source": "m15",
+        "target": "m16",
+        "label": null
+      },
+      {
+        "id": "e20",
+        "source": "m15",
+        "target": "m17",
+        "label": null
+      }
+    ]
+  }
+}

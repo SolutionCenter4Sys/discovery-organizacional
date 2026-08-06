@@ -1,0 +1,30 @@
+---
+description: Agentes OpenAI — pipeline fluxograma e auxiliares
+globs: src/lib/agents/**
+alwaysApply: false
+---
+
+# Agentes IA — Orchestra
+
+Docs: **`.cursor/docs/lib/agents/`** · Client: **`openai-client.ts`**
+
+## Infra
+
+- `getOpenAI()` · `callJsonAgent<T>` · `callTextAgent`
+- `newAiRun()` — atribuição `ai_run_id` em nós gerados
+- Modelo: **gpt-4o**
+
+## Pipeline fluxograma (opt-in, 5 agentes)
+
+1. `runInputValidator` · 2. `runCoherenceValidator` · 3. `runExceptionReviewer` · 4. `runApprover` · 5. `runMermaidGenerator`
+
+**Nunca** invocar automaticamente no bootstrap — clique explícito do usuário.
+
+## Auxiliares
+
+- `runAutomationPrefill` — pós-mapeamento
+- `runImportConsolidator` — metadados pós-import
+
+## Documentos
+
+Inputs Agent 1: ver **`.cursor/docs/lib/document-pipeline.md`**

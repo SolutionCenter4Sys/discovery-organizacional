@@ -1,0 +1,253 @@
+{
+  "pdfPath": "C:\\Users\\PedroRobertRezende\\Downloads\\003 Negócios 1.pdf",
+  "benchmarkDate": "2026-06-26",
+  "recommendedModel": "gpt-5.2",
+  "bestQualityModel": "gpt-5.2",
+  "recommendationRationale": null,
+  "results": [
+    {
+      "model": "gpt-5.2",
+      "ok": true,
+      "elapsedMs": 12215,
+      "nodes": 13,
+      "edges": 12,
+      "rhombus": 2,
+      "score": 0.888,
+      "labelRecall": 0.818,
+      "missingLabels": [
+        "Mantém Fluxo de Prospecção",
+        "Término de relacionamento com cliente"
+      ],
+      "forbiddenHits": [],
+      "usage": {
+        "model": "gpt-5.2",
+        "prompt_tokens": 2903,
+        "completion_tokens": 763,
+        "total_tokens": 3666,
+        "estimated_cost_usd": 0.002382,
+        "call_count": 1
+      },
+      "valueScore": 373,
+      "costPer1kTokensUsd": 0.0006,
+      "labels": [
+        "Oportunidade",
+        "Posicionamento para as áreas envolvidas",
+        "Acompanhamento interno das soluções",
+        "(∅)",
+        "Acompanhamento das soluções com cliente",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "Acompanhamento periódico de Pós Venda",
+        "Compartilhamento de informações internamente",
+        "(∅)",
+        "(∅)",
+        "(∅)",
+        "No Go"
+      ]
+    },
+    {
+      "model": "gpt-5.4-nano",
+      "ok": true,
+      "elapsedMs": 9111,
+      "nodes": 14,
+      "edges": 10,
+      "rhombus": 2,
+      "score": 0.804,
+      "labelRecall": 0.727,
+      "missingLabels": [
+        "Oportunidade",
+        "Mantém Fluxo de Prospecção",
+        "Término de relacionamento com cliente"
+      ],
+      "forbiddenHits": [],
+      "usage": {
+        "model": "gpt-5.4-nano",
+        "prompt_tokens": 2903,
+        "completion_tokens": 810,
+        "total_tokens": 3713,
+        "estimated_cost_usd": 0.0024571999999999997,
+        "call_count": 1
+      },
+      "valueScore": 327,
+      "costPer1kTokensUsd": 0.0007,
+      "labels": [
+        "Contato inicial",
+        "Posicionamento para as áreas envolvidas",
+        "Acompanhamento interno das soluções",
+        "(∅)",
+        "Acompanhamento das soluções com cliente",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "Acompanhamento periódico de Pós Venda",
+        "Compartilhamento de informações",
+        "(∅)",
+        "Entrega/Fechamento do pós venda",
+        "Retorno de relacionamento com cliente",
+        "No Go",
+        "Caso não seja viável"
+      ]
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "ok": true,
+      "elapsedMs": 7934,
+      "nodes": 12,
+      "edges": 10,
+      "rhombus": 2,
+      "score": 0.704,
+      "labelRecall": 0.545,
+      "missingLabels": [
+        "Oportunidade",
+        "No Go",
+        "Acompanhamento periódico de Pós Venda",
+        "Mantém Fluxo de Prospecção",
+        "Término de relacionamento com cliente"
+      ],
+      "forbiddenHits": [],
+      "usage": {
+        "model": "gpt-5.4-mini",
+        "prompt_tokens": 2903,
+        "completion_tokens": 765,
+        "total_tokens": 3668,
+        "estimated_cost_usd": 0.0023851999999999996,
+        "call_count": 1
+      },
+      "valueScore": 295,
+      "costPer1kTokensUsd": 0.0007,
+      "labels": [
+        "Operacional",
+        "Posicionamento para as áreas envolvidas",
+        "Acompanhamento interno das soluções",
+        "Caso não seja viável",
+        "(∅)",
+        "Acompanhamento das soluções com cliente",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "Compartilhamento de informações internamente",
+        "(∅)",
+        "(∅)",
+        "(∅)"
+      ]
+    },
+    {
+      "model": "gpt-5.2-chat-latest",
+      "ok": true,
+      "elapsedMs": 23741,
+      "nodes": 11,
+      "edges": 9,
+      "rhombus": 2,
+      "score": 0.831,
+      "labelRecall": 0.818,
+      "missingLabels": [
+        "Acompanhamento periódico de Pós Venda",
+        "Mantém Fluxo de Prospecção"
+      ],
+      "forbiddenHits": [],
+      "usage": {
+        "model": "gpt-5.2-chat-latest",
+        "prompt_tokens": 2885,
+        "completion_tokens": 1129,
+        "total_tokens": 4014,
+        "estimated_cost_usd": 0.0029604,
+        "call_count": 1
+      },
+      "valueScore": 281,
+      "costPer1kTokensUsd": 0.0007,
+      "labels": [
+        "Oportunidade",
+        "Posicionamento para as áreas envolvidas",
+        "Acompanhamento interno das soluções",
+        "(∅)",
+        "No Go",
+        "Acompanhamento das soluções com cliente",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "Compartilhamento de informações internamente",
+        "(∅)",
+        "Término de relacionamento com cliente (churn e mrr?)"
+      ]
+    },
+    {
+      "model": "gpt-5-mini",
+      "ok": true,
+      "elapsedMs": 37112,
+      "nodes": 11,
+      "edges": 8,
+      "rhombus": 2,
+      "score": 0.719,
+      "labelRecall": 0.636,
+      "missingLabels": [
+        "Oportunidade",
+        "Acompanhamento interno das soluções",
+        "Acompanhamento periódico de Pós Venda",
+        "Mantém Fluxo de Prospecção"
+      ],
+      "forbiddenHits": [],
+      "usage": {
+        "model": "gpt-5-mini",
+        "prompt_tokens": 2903,
+        "completion_tokens": 3572,
+        "total_tokens": 6475,
+        "estimated_cost_usd": 0.0068764,
+        "call_count": 1
+      },
+      "valueScore": 105,
+      "costPer1kTokensUsd": 0.0011,
+      "labels": [
+        "Operacional",
+        "Posicionamento para as áreas envolvidas",
+        "(∅)",
+        "No Go",
+        "Acompanhamento das soluções com cliente",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "Compartilhamento de informações internamente",
+        "(∅)",
+        "Entrega / Conclusão do projeto ou treino",
+        "Término de relacionamento com cliente (adormecimento)"
+      ]
+    },
+    {
+      "model": "gpt-5-nano",
+      "ok": true,
+      "elapsedMs": 51193,
+      "nodes": 13,
+      "edges": 12,
+      "rhombus": 2,
+      "score": 0.788,
+      "labelRecall": 0.636,
+      "missingLabels": [
+        "Oportunidade",
+        "No Go",
+        "Mantém Fluxo de Prospecção",
+        "Término de relacionamento com cliente"
+      ],
+      "forbiddenHits": [],
+      "usage": {
+        "model": "gpt-5-nano",
+        "prompt_tokens": 3306,
+        "completion_tokens": 5850,
+        "total_tokens": 9156,
+        "estimated_cost_usd": 0.0106824,
+        "call_count": 1
+      },
+      "valueScore": 74,
+      "costPer1kTokensUsd": 0.0012,
+      "labels": [
+        "(∅)",
+        "Posicionamento para as áreas envolvidas",
+        "Acompanhamento interno das soluções",
+        "(∅)",
+        "Acompanhamento das soluções com cliente",
+        "Disponibilização de proposta ao cliente",
+        "Gestão de Relacionamento",
+        "Acompanhamento periódico de Pós Venda",
+        "Compartilhamento de informações internamente",
+        "(∅)",
+        "Término de relacionamento com o cliente",
+        "(∅)",
+        "(∅)"
+      ]
+    }
+  ]
+}

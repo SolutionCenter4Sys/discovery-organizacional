@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "notes": "Limites mínimos calibrados em 2026-06-22 (spike 004 + smoke pdf-hybrid). PDFs não versionados — ver pdfs/README.md.",
+  "fixtures": [
+    {
+      "id": "003-negocios-paren",
+      "fileName": "003 Negócios (1).pdf",
+      "minNodes": 10,
+      "minEdges": 12,
+      "minLabeledNodes": 8,
+      "preferredMethod": "pdf-vector",
+      "mustHaveLabels": [
+        "Objetivo Área de Negócio",
+        "Prospecção"
+      ]
+    },
+    {
+      "id": "003-negocios-1",
+      "fileName": "003 Negócios 1.pdf",
+      "minNodes": 6,
+      "minEdges": 6,
+      "minLabeledNodes": 5,
+      "preferredMethod": null,
+      "mustHaveLabels": [
+        "Gestão de Relacionamento"
+      ]
+    },
+    {
+      "id": "004-solution-center",
+      "fileName": "004 Solution Center (1) (1).pdf",
+      "minNodes": 8,
+      "minEdges": 10,
+      "minLabeledNodes": 6,
+      "preferredMethod": "pdf-vector",
+      "mustHaveLabels": [
+        "Cabe ajustes?",
+        "Preenchimento do PW"
+      ]
+    },
+    {
+      "id": "009-delivery",
+      "fileName": "009 Delivery (1).pdf",
+      "minNodes": 5,
+      "minEdges": 4,
+      "minLabeledNodes": 4,
+      "preferredMethod": "pdf-vector",
+      "mustHaveLabels": [
+        "Sprint Planning",
+        "Change Request?"
+      ]
+    }
+  ]
+}

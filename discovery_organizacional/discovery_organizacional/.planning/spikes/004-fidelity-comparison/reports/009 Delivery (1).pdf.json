@@ -1,0 +1,476 @@
+{
+  "file": "009 Delivery (1).pdf",
+  "context": {
+    "flowTexts": 156,
+    "rawShapes": 57,
+    "rawLines": 29,
+    "expectedNodes": 39
+  },
+  "strategies": [
+    {
+      "id": "rect19-only",
+      "name": "A: rect19 (baseline spike 003)",
+      "ok": true,
+      "ms": 128,
+      "score": 0.15,
+      "metrics": {
+        "strategy": "rect19-only",
+        "nodes": 2,
+        "edges": 2,
+        "labeledNodes": 2,
+        "labelCoverage": 0.01,
+        "rawShapes": 57,
+        "rawLines": 29,
+        "flowTextRuns": 156,
+        "edgeLineRatio": 0.07
+      },
+      "topologyOk": true,
+      "topologyWarnings": 1,
+      "sampleLabels": [
+        "Realese com mais Sprints",
+        "Documento Interno"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "shape-0",
+            "label": "Realese com mais Sprints",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 0,
+              "y": -69.12001000000001,
+              "width": 757.79688,
+              "height": 276
+            }
+          },
+          {
+            "id": "shape-1",
+            "label": "Documento Interno",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 0,
+              "y": -1832.7047100000002,
+              "width": 5599.8135,
+              "height": 2039.5847
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge-0",
+            "source": "shape-0",
+            "target": "shape-1"
+          },
+          {
+            "id": "edge-1",
+            "source": "shape-1",
+            "target": "shape-0"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": []
+      }
+    },
+    {
+      "id": "bezier-ctm",
+      "name": "B: bezier + CTM",
+      "ok": true,
+      "ms": 110,
+      "score": 0.43,
+      "metrics": {
+        "strategy": "bezier-ctm",
+        "nodes": 10,
+        "edges": 10,
+        "labeledNodes": 9,
+        "labelCoverage": 0.06,
+        "rawShapes": 57,
+        "rawLines": 29,
+        "flowTextRuns": 156,
+        "edgeLineRatio": 0.34
+      },
+      "topologyOk": true,
+      "topologyWarnings": 1,
+      "sampleLabels": [
+        "Kicko",
+        "Planning da Release (PI Planning)",
+        "Sprint Planning",
+        "SIM change",
+        "Aprovação Formal da Sprint",
+        "(vazio)",
+        "Change Request?",
+        "Retrospectiva da Release"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "n-1",
+            "label": "Kicko",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 15.09404505108143,
+              "y": 108.8474954646875,
+              "width": 10.50073434250065,
+              "height": 10.497920042590764
+            }
+          },
+          {
+            "id": "n-5",
+            "label": "Planning da Release (PI Planning)",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 37.4875472380188,
+              "y": 109.19249545031249,
+              "width": 21.09518758344396,
+              "height": 7.130403419167976
+            }
+          },
+          {
+            "id": "n-6",
+            "label": "Sprint Planning",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 91.16442340148221,
+              "y": 109.19249545031249,
+              "width": 21.435387645699095,
+              "height": 7.130403419167976
+            }
+          },
+          {
+            "id": "n-7",
+            "label": "SIM change",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 69.2210419157898,
+              "y": 122.2425021065622,
+              "width": 13.759320407069552,
+              "height": 7.130403419167976
+            }
+          },
+          {
+            "id": "n-17",
+            "label": "Aprovação Formal da Sprint",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 351.9193221366943,
+              "y": 109.43999544,
+              "width": 25.965554703389216,
+              "height": 7.130403419167976
+            }
+          },
+          {
+            "id": "n-18",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 389.517562919427,
+              "y": 110.34199860942958,
+              "width": 7.863128481565184,
+              "height": 5.3548928746492805
+            }
+          },
+          {
+            "id": "n-19",
+            "label": "Change Request?",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 71.44984995687615,
+              "y": 109.99162646523173,
+              "width": 9.558274465712614,
+              "height": 5.5306230894039174
+            }
+          },
+          {
+            "id": "n-22",
+            "label": "Retrospectiva da Release",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 210.7239896198334,
+              "y": 69.30749711218752,
+              "width": 25.965554703389245,
+              "height": 7.130403419167976
+            }
+          },
+          {
+            "id": "n-26",
+            "label": "Lições Aprendidas e Retroalimentações",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 170.4531816977838,
+              "y": 69.20999711624998,
+              "width": 25.965554703389245,
+              "height": 7.130403419167976
+            }
+          },
+          {
+            "id": "n-28",
+            "label": "UpStream",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 15.09404505108143,
+              "y": 93.79499609187499,
+              "width": 10.50073434250065,
+              "height": 10.497920042590764
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e-0",
+            "source": "n-5",
+            "target": "n-19"
+          },
+          {
+            "id": "e-1",
+            "source": "n-6",
+            "target": "n-7"
+          },
+          {
+            "id": "e-5",
+            "source": "n-1",
+            "target": "n-5"
+          },
+          {
+            "id": "e-10",
+            "source": "n-17",
+            "target": "n-18"
+          },
+          {
+            "id": "e-11",
+            "source": "n-18",
+            "target": "n-6"
+          },
+          {
+            "id": "e-12",
+            "source": "n-18",
+            "target": "n-22"
+          },
+          {
+            "id": "e-13",
+            "source": "n-19",
+            "target": "n-6"
+          },
+          {
+            "id": "e-14",
+            "source": "n-26",
+            "target": "n-5"
+          },
+          {
+            "id": "e-15",
+            "source": "n-22",
+            "target": "n-26"
+          },
+          {
+            "id": "e-16",
+            "source": "n-28",
+            "target": "n-5"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 19 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "text-cluster",
+      "name": "C: text-cluster",
+      "ok": true,
+      "ms": 121,
+      "score": 0.35,
+      "metrics": {
+        "strategy": "text-cluster",
+        "nodes": 2,
+        "edges": 2,
+        "labeledNodes": 2,
+        "labelCoverage": 1.04,
+        "rawShapes": 57,
+        "rawLines": 29,
+        "flowTextRuns": 156,
+        "edgeLineRatio": 0.07
+      },
+      "topologyOk": true,
+      "topologyWarnings": 1,
+      "sampleLabels": [
+        "Change Request: Aumento de esforço: Escopo, entregáveis ou Complexidade comparado ao Realese com mais Sprints contratado na proposta. UpStream Não é Change: Troca de PBIs ou prioridades, negociadas diante do mesmo esforço contratado na proposta Última Sprint da Release Não Não Não Planning da Release Desenvolvimento do Change Aprovado Aprovado Change Aprovado Etapa/Sprint /Fase Não Sim Sim Sprint Planning Code Review QA Integrado Validação do PO / Cliente Não Sim Review Aprovação Formal da Sprint Request? Request? (PI Planning) Software Kicko Envio da proposta para novo FIM projeto SIM SIM Atividades: Atividades: Atividades: Atividades: Atividades: Ambiente de Homologação: Recorrência Atividades: Atividades: Processo de Qualidade e Segurança Execução dos cenários de testes Validação Funcional Priorização de Valor Programação de Front- end, Back- Preparo: Roteiro (massa de dados + Atribuição de Tasks nas PBI do Software Autmoatizado ou Manual Cerimônia de encerramento do Plano das Sprints end, ETL, Batch ou API Casos de uso) + Ensaio + Meta de esforço change Formalização com Cliente exemplo: (Sonarqube ou Garantia de 90 dias Parking Lot projeto Validação não Funcional Mapas de Integração Testes Unitários Alinhamento prévio do Roteiro com change Atribuição de Responsáveis De acordo para Faturamento Checkmarxs) *Pode estar automatizado na (exemplo: Performance, carga, Levantamento de Riscos PM. Se possível deixar o software Pipeline segurança) Ordenação das atividades Desenho de Arquitetura pilotável para o cliente ou deixar *Pode estar automatizado na To- be/Backlog: Envolvimento de todas as equipes Atividades DevOps claro que os cenários estão Pipeline *Caso seja a última Sprint da Deploy em HML após validação Plano de Testes e Deploy Atividades de Banco de Dados limitados neste ambiente. Sem recorrência Levantamento do Parking Lot Release, recomendado que faça um Bugs e não conformidades dentro do escopo Visão da Arquitetura Spike (estudo de viabilidade Dinâmica de Priorização Deploy no ambiente de QA teste regressivo de todo o projeto. nir SLA para respostas Fluxo da Informação técnica) Entradas: Demonstração do “Antes Termo de encerramento Nova Proposta de Projeto Identi cador de Bug ou melhoria do escopo e Depois” Front- End depois Atestado técnico FIM Plano de comunicação / De nição de ponto focal *Outras Práticas da PI Planning Deploy no ambiente de Dev demonstrar Engenharia de Back- NPS Final end, aplicações de arquitetura, Kit de entregáveis qualidade do Software e Banco. Saídas: Apresentação com Storytelling para gerar efeito \"The Voice\" NPS parcial Deploy em Produção ou Pré- Produção",
+        "Preparo: Preparo da dinâmica + cada participante envia seu SWOT + Líderes + PO preparam planos de melhoria. Rever o uxo Entradas: Word Cloud dos SWOT + Priorização dos Problemas. Saídas: De nições, Soluções e PMO Resoluções para as questões priorizadas + eNPS + Ata Lições Aprendidas e Retrospectiva da Release Retroalimentações"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "tc-1",
+            "label": "Change Request: Aumento de esforço: Escopo, entregáveis ou Complexidade comparado ao Realese com mais Sprints contratado na proposta. UpStream Não é Change: Troca de PBIs ou prioridades, negociadas diante do mesmo esforço contratado na proposta Última Sprint da Release Não Não Não Planning da Release Desenvolvimento do Change Aprovado Aprovado Change Aprovado Etapa/Sprint /Fase Não Sim Sim Sprint Planning Code Review QA Integrado Validação do PO / Cliente Não Sim Review Aprovação Formal da Sprint Request? Request? (PI Planning) Software Kicko Envio da proposta para novo FIM projeto SIM SIM Atividades: Atividades: Atividades: Atividades: Atividades: Ambiente de Homologação: Recorrência Atividades: Atividades: Processo de Qualidade e Segurança Execução dos cenários de testes Validação Funcional Priorização de Valor Programação de Front- end, Back- Preparo: Roteiro (massa de dados + Atribuição de Tasks nas PBI do Software Autmoatizado ou Manual Cerimônia de encerramento do Plano das Sprints end, ETL, Batch ou API Casos de uso) + Ensaio + Meta de esforço change Formalização com Cliente exemplo: (Sonarqube ou Garantia de 90 dias Parking Lot projeto Validação não Funcional Mapas de Integração Testes Unitários Alinhamento prévio do Roteiro com change Atribuição de Responsáveis De acordo para Faturamento Checkmarxs) *Pode estar automatizado na (exemplo: Performance, carga, Levantamento de Riscos PM. Se possível deixar o software Pipeline segurança) Ordenação das atividades Desenho de Arquitetura pilotável para o cliente ou deixar *Pode estar automatizado na To- be/Backlog: Envolvimento de todas as equipes Atividades DevOps claro que os cenários estão Pipeline *Caso seja a última Sprint da Deploy em HML após validação Plano de Testes e Deploy Atividades de Banco de Dados limitados neste ambiente. Sem recorrência Levantamento do Parking Lot Release, recomendado que faça um Bugs e não conformidades dentro do escopo Visão da Arquitetura Spike (estudo de viabilidade Dinâmica de Priorização Deploy no ambiente de QA teste regressivo de todo o projeto. nir SLA para respostas Fluxo da Informação técnica) Entradas: Demonstração do “Antes Termo de encerramento Nova Proposta de Projeto Identi cador de Bug ou melhoria do escopo e Depois” Front- End depois Atestado técnico FIM Plano de comunicação / De nição de ponto focal *Outras Práticas da PI Planning Deploy no ambiente de Dev demonstrar Engenharia de Back- NPS Final end, aplicações de arquitetura, Kit de entregáveis qualidade do Software e Banco. Saídas: Apresentação com Storytelling para gerar efeito \"The Voice\" NPS parcial Deploy em Produção ou Pré- Produção",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 9.00461707659926,
+              "y": 79.55660340830804,
+              "width": 537.5621031568381,
+              "height": 93.47634687935764
+            }
+          },
+          {
+            "id": "tc-2",
+            "label": "Preparo: Preparo da dinâmica + cada participante envia seu SWOT + Líderes + PO preparam planos de melhoria. Rever o uxo Entradas: Word Cloud dos SWOT + Priorização dos Problemas. Saídas: De nições, Soluções e PMO Resoluções para as questões priorizadas + eNPS + Ata Lições Aprendidas e Retrospectiva da Release Retroalimentações",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 168.8099963821365,
+              "y": 39.728364148918075,
+              "width": 72.83449517429273,
+              "height": 46.55635587908512
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e-0",
+            "source": "tc-1",
+            "target": "tc-2"
+          },
+          {
+            "id": "e-1",
+            "source": "tc-2",
+            "target": "tc-1"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 1 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "geo-text",
+      "name": "D: geo + text híbrido",
+      "ok": true,
+      "ms": 131,
+      "score": 0.35,
+      "metrics": {
+        "strategy": "geo-text",
+        "nodes": 6,
+        "edges": 5,
+        "labeledNodes": 6,
+        "labelCoverage": 0.05,
+        "rawShapes": 57,
+        "rawLines": 29,
+        "flowTextRuns": 156,
+        "edgeLineRatio": 0.17
+      },
+      "topologyOk": true,
+      "topologyWarnings": 1,
+      "sampleLabels": [
+        "Kicko",
+        "Planning da Release (PI Planning)",
+        "Retrospectiva da Release",
+        "Lições Aprendidas e Retroalimentações",
+        "UpStream",
+        "Envolvimento de todas as equipes"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "g-1",
+            "label": "Kicko",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 15.09404505108143,
+              "y": 108.8474954646875,
+              "width": 10.50073434250065,
+              "height": 10.497920042590764
+            }
+          },
+          {
+            "id": "g-5",
+            "label": "Planning da Release (PI Planning)",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 37.4875472380188,
+              "y": 109.19249545031249,
+              "width": 21.09518758344396,
+              "height": 7.130403419167976
+            }
+          },
+          {
+            "id": "g-22",
+            "label": "Retrospectiva da Release",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 210.7239896198334,
+              "y": 69.30749711218752,
+              "width": 25.965554703389245,
+              "height": 7.130403419167976
+            }
+          },
+          {
+            "id": "g-26",
+            "label": "Lições Aprendidas e Retroalimentações",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 170.4531816977838,
+              "y": 69.20999711624998,
+              "width": 25.965554703389245,
+              "height": 7.130403419167976
+            }
+          },
+          {
+            "id": "g-28",
+            "label": "UpStream",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 15.09404505108143,
+              "y": 93.79499609187499,
+              "width": 10.50073434250065,
+              "height": 10.497920042590764
+            }
+          },
+          {
+            "id": "x-18",
+            "label": "Envolvimento de todas as equipes",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 34.705806387258,
+              "y": 131.40329901962897,
+              "width": 40,
+              "height": 14
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e-1",
+            "source": "g-5",
+            "target": "x-18"
+          },
+          {
+            "id": "e-6",
+            "source": "g-1",
+            "target": "g-5"
+          },
+          {
+            "id": "e-20",
+            "source": "g-26",
+            "target": "g-5"
+          },
+          {
+            "id": "e-23",
+            "source": "g-22",
+            "target": "g-26"
+          },
+          {
+            "id": "e-24",
+            "source": "g-28",
+            "target": "g-5"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 137 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "vision",
+      "ok": false,
+      "error": "The API version \"5.6.205\" does not match the Worker version \"4.10.38\".",
+      "ms": 2
+    }
+  ]
+}

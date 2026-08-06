@@ -1,0 +1,32 @@
+---
+description: Motor de importação visual — ImportGraph, extractors, normalizer
+globs: src/lib/import/**
+alwaysApply: false
+---
+
+# Import Engine — Orchestra
+
+Docs: **`.cursor/docs/lib/import/`** · API: **`.cursor/docs/api/import-visual.md`**
+
+## Pipeline visual (unidirecional)
+
+```
+detectImportFormat → extract (pdf|vision|svg) → ImportGraph
+  → validateTopology → graphToReactFlow → reactFlowToMermaid → persist
+```
+
+**Proibido** `mermaidToReactFlow` no caminho visual (exceto `mermaid-text` legado).
+
+## Classificação
+
+**Geometry-first** em `classify-node-type.ts` — label não decide action/decision.
+
+## Entry points
+
+- `runImport()` — `import-engine.ts`
+- `persistVisualImport()` — nova versão `approved`, `source_type: file`
+- Miro: `miro-to-graph` → mesmo normalizer
+
+## Erros
+
+`TOPOLOGY_INVALID` (422) · `EXTRACTION_FAILED` · `ImportApiError` no client

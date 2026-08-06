@@ -1,0 +1,30 @@
+---
+description: Contexto das telas e fluxos de usuário do Orchestra
+globs: src/app/**/page.tsx
+alwaysApply: false
+---
+
+# Telas — Orchestra
+
+Documentação detalhada: **`.cursor/docs/screens/`** (índice em `.cursor/docs/README.md`).
+
+## Mapa sidebar
+
+Dashboard · Áreas · Processos · Catálogo · Sistemas · Pipeline · Comparar · Resumo · Simulador · Configurações
+
+## Rotas públicas
+
+- `/login` — auth email/senha
+- `/d/[slug]` — onboarding respondente → login → `/chat/[id]`
+
+## Hub crítico
+
+`/processes/[id]` — stepper discovery + tabs Resultados (fluxograma, ROI, chat, etc.). Query params: `?tab=`, `?import=miro`, `?fitView=1`.
+
+## Client data
+
+Páginas usam **`@/lib/supabase-queries`** (fetch + cookie). Nunca importar `pool`.
+
+## Layout
+
+`AppShell` + `Sidebar` — bypass público alinhado a `src/proxy.ts` (D-16).

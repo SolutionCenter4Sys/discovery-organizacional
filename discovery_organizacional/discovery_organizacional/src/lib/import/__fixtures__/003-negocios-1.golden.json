@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "version": 1,
+    "sourceFile": "003 Negócios 1.pdf",
+    "flowName": "Relacionamento e acompanhamento pós vendas",
+    "curatedAt": "2026-06-17T00:00:00.000Z",
+    "curatedBy": "ORG-synthetic",
+    "notes": "Placeholder sintético — substituir após curadoria ORG (plan 04-04)"
+  },
+  "method": "vision",
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "g-start",
+      "label": "Início",
+      "shape": "ellipse",
+      "bbox": { "x": 0, "y": 0, "width": 120, "height": 60 }
+    },
+    {
+      "id": "g-n-rect",
+      "label": "Aprovado?",
+      "shape": "rectangle",
+      "bbox": { "x": 150, "y": 0, "width": 160, "height": 80 }
+    },
+    {
+      "id": "g-n-rhombus",
+      "label": "Condição",
+      "shape": "rhombus",
+      "bbox": { "x": 350, "y": 0, "width": 120, "height": 120 }
+    },
+    {
+      "id": "g-n-sticky",
+      "label": "Nota de contexto",
+      "shape": "sticky",
+      "bbox": { "x": 500, "y": 100, "width": 140, "height": 80 }
+    },
+    {
+      "id": "g-end",
+      "label": "Fim",
+      "shape": "ellipse",
+      "bbox": { "x": 350, "y": 200, "width": 120, "height": 60 }
+    }
+  ],
+  "edges": [
+    { "id": "g-e-start-rect", "source": "g-start", "target": "g-n-rect" },
+    { "id": "g-e-rect-rhombus", "source": "g-n-rect", "target": "g-n-rhombus" },
+    {
+      "id": "g-e-rhombus-end",
+      "source": "g-n-rhombus",
+      "target": "g-end",
+      "label": "Sim",
+      "style": "dashed"
+    },
+    { "id": "g-e-rhombus-sticky", "source": "g-n-rhombus", "target": "g-n-sticky", "label": "Não" }
+  ]
+}

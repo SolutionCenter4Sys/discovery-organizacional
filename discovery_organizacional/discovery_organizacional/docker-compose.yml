@@ -1,0 +1,46 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_TOKENS_MODULE_ENABLED: ${NEXT_PUBLIC_TOKENS_MODULE_ENABLED:-false}
+    env_file: .env
+    environment:
+      HOSTNAME: "0.0.0.0"
+      PORT: "3000"
+      STORAGE_BACKEND: filesystem
+      DOCUMENTS_STORAGE_PATH: /data/documents
+      TOKENS_MODULE_ENABLED: ${TOKENS_MODULE_ENABLED:-false}
+      NEXT_PUBLIC_TOKENS_MODULE_ENABLED: ${NEXT_PUBLIC_TOKENS_MODULE_ENABLED:-false}
+    volumes:
+      - documents_data:/data/documents
+    restart: unless-stopped
+    networks:
+      default: {}
+      easypanel-automacoes_inteligentes:
+        aliases:
+          - automacoes_inteligentes_discovery_organizacional_frontend
+
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    env_file: .env
+    environment:
+      MINIO_ROOT_USER: ${S3_ACCESS_KEY}
+      MINIO_ROOT_PASSWORD: ${S3_SECRET_KEY}
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+    restart: unless-stopped
+
+networks:
+  default: {}
+  easypanel-automacoes_inteligentes:
+    external: true
+
+volumes:
+  minio_data:
+  documents_data:

@@ -1,0 +1,32 @@
+---
+description: Índice mestre do produto Orchestra — links para documentação detalhada
+alwaysApply: true
+---
+
+# Orchestra — Contexto do Produto
+
+Manual operacional completo em **`.cursor/docs/README.md`**.
+
+## Regra de manutenção
+
+Ao alterar **exports públicos**, **rotas** ou **contratos de API**, atualize o doc correspondente em `.cursor/docs/`.
+
+## Links rápidos
+
+| Tópico | Doc |
+|--------|-----|
+| Arquitetura | `.cursor/docs/architecture/overview.md` |
+| Telas (20 rotas) | `.cursor/docs/screens/` |
+| APIs | `.cursor/docs/client/supabase-queries.md` + `.cursor/docs/api/` |
+| PostgreSQL | `.cursor/docs/lib/db/` + `.cursor/rules/database-stack.mdc` |
+| Fluxograma AS-IS | `.cursor/docs/components/flowchart-ui.md` |
+| Import visual | `.cursor/docs/lib/import/` |
+| Agentes IA | `.cursor/docs/lib/agents/` |
+
+## Stack (resumo)
+
+Next.js 16 · PostgreSQL (`pg` pool) · OpenAI gpt-4o · **sem Supabase SDK** · single-tenant `ORG_ID`.
+
+## Hierarquia de domínio
+
+Organization → Campaign (área) → Process → {responses, chat, scores, flowchart, documents}

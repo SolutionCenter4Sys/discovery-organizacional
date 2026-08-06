@@ -1,0 +1,2 @@
+# Extração de texto posicionado em PDFs Miro/Skia (scripts/pdf-extract-spans.py)
+PyMuPDF>=1.24.0

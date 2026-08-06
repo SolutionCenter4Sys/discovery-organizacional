@@ -1,0 +1,24 @@
+{
+  "spans": [
+    { "x": 87, "y": 72, "x1": 101, "y1": 73.4, "text": "Ações de Plano de Conta" },
+    { "x": 90, "y": 95, "x1": 130, "y1": 96.4, "text": "\"Citação longa de autor famoso aqui\"" },
+    { "x": 92, "y": 110, "x1": 115, "y1": 111.4, "text": "• SLA 24h para resposta" }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "label": "Ações de Plano de Conta",
+        "shape": "rectangle",
+        "bbox": { "x": 80, "y": 70, "width": 60, "height": 50 }
+      },
+      {
+        "id": "spurious",
+        "label": "\"Citação longa de autor famoso aqui\"",
+        "shape": "rectangle",
+        "bbox": { "x": 88, "y": 94, "width": 45, "height": 8 }
+      }
+    ],
+    "edges": []
+  }
+}

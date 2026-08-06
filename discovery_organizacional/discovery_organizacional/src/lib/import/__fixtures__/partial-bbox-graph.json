@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Início",
+      "shape": "ellipse",
+      "bbox": { "x": 0, "y": 100, "width": 80, "height": 80 }
+    },
+    {
+      "id": "n2",
+      "label": "Ação A",
+      "shape": "rectangle",
+      "bbox": { "x": 200, "y": 90, "width": 180, "height": 60 }
+    },
+    {
+      "id": "n3",
+      "label": "Decisão",
+      "shape": "rhombus",
+      "bbox": { "x": 500, "y": 70, "width": 160, "height": 100 }
+    },
+    {
+      "id": "n4",
+      "label": "Fim OK",
+      "shape": "rectangle",
+      "bbox": { "x": 800, "y": 40, "width": 140, "height": 50 }
+    },
+    {
+      "id": "n5",
+      "label": "Órfão",
+      "shape": "rectangle"
+    }
+  ],
+  "edges": [
+    { "id": "e1", "source": "n1", "target": "n2" },
+    { "id": "e2", "source": "n2", "target": "n3" },
+    { "id": "e3", "source": "n3", "target": "n4" },
+    { "id": "e4", "source": "n3", "target": "n5" }
+  ]
+}

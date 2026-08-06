@@ -1,0 +1,38 @@
+---
+description: Contexto do banco de dados do projeto — PostgreSQL self-hosted via pg Pool
+alwaysApply: true
+---
+
+# Banco de Dados: PostgreSQL Self-Hosted
+
+Este projeto **não usa Supabase**. O banco foi migrado para PostgreSQL self-hosted.
+
+## Stack de banco
+
+- **Driver**: `pg` (node-postgres) com Pool de conexões
+- **Pool**: `src/lib/db/pool.ts` — singleton via `globalThis._pgPool`
+- **Queries**: `src/lib/db/queries.ts` — todas as funções de acesso ao banco
+- **Camada HTTP**: `src/lib/supabase-queries.ts` — wrapper de `fetch` para as API routes (o nome "supabase" é histórico, não usa SDK do Supabase)
+
+## Variáveis de ambiente obrigatórias
+
+```
+DATABASE_URL=postgresql://user:password@host:5432/dbname
+DATABASE_SSL=true   # ou false para conexões locais sem TLS
+```
+
+## Schema e migrations
+
+Os SQLs de schema ficam em `supabase/migrations/` (nome histórico, não requer CLI do Supabase).
+Execute-os diretamente no banco via `psql` ou qualquer cliente PostgreSQL.
+
+## Regras para agentes
+
+- Nunca sugerir `@supabase/supabase-js` ou chamadas ao Supabase Auth/Storage
+- Novas queries vão em `src/lib/db/queries.ts` usando `pool.query(...)`
+- Novos endpoints vão em `src/app/api/` como Route Handlers do Next.js
+- O Pool **deve** ter listener de `'error'` para evitar crash do Node.js
+
+## Documentação detalhada
+
+Catálogo de funções SQL e RBAC: **`.cursor/docs/lib/db/`** · Rule complementar: **`db-layer.mdc`**

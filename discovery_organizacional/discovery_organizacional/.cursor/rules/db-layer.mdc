@@ -1,0 +1,32 @@
+---
+description: Camada de dados PostgreSQL — queries e RBAC
+globs:
+  - src/lib/db/**
+  - db/migrations/**
+alwaysApply: false
+---
+
+# DB Layer — Orchestra
+
+Guardrails base: **`database-stack.mdc`**. Catálogo de funções: **`.cursor/docs/lib/db/`**
+
+## Regras
+
+- SQL **somente** em `src/lib/db/*-queries.ts`
+- Pool singleton `pool.ts` — listener `'error'` obrigatório
+- Parametrizado `$1, $2` — nunca concatenar input
+- PATCH via whitelist (`pickAllowedUpdates`)
+
+## Módulos
+
+| Arquivo | Domínio |
+|---------|---------|
+| `queries.ts` | campaigns, processes, responses, scores, chat, stage |
+| `flowchart-queries.ts` | versionamento AS-IS — **único** acesso a `process_flowcharts` |
+| `catalog-queries.ts` | catálogo org + `ORG_ID` |
+| `require-auth.ts` | sessão + RBAC |
+| `users-queries.ts` | bcrypt, roles |
+
+## Migrations
+
+Canônico: `db/migrations/` via `npm run migrate`.

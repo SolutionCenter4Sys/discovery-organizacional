@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Spike 003 — PDF Vector Extractor</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #111; }
+    body { margin: 24px; max-width: 960px; }
+    h1 { font-size: 1.25rem; }
+    .panel { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin: 16px 0; }
+    pre { background: #f6f8fa; padding: 12px; overflow: auto; font-size: 12px; }
+    .cmd { background: #eef; padding: 8px; border-radius: 4px; font-family: monospace; font-size: 13px; }
+    ul { line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <h1>Spike 003 — Visualizador de extração vetorial</h1>
+  <p>
+    Este spike valida o extractor vetorial de PDF. Para testar com seus fluxogramas reais (Miro/Skia),
+    use o comando abaixo no terminal do projeto.
+  </p>
+
+  <div class="panel">
+    <strong>Comando (PDF único)</strong>
+    <div class="cmd">npx tsx .planning/spikes/003-pdf-vector-extractor-proto/run.mjs "C:\caminho\seu-fluxo.pdf"</div>
+  </div>
+
+  <div class="panel">
+    <strong>Comando (lote — coloque PDFs em <code>.planning/spikes/fixtures/pdfs/</code>)</strong>
+    <div class="cmd">npx tsx .planning/spikes/003-pdf-vector-extractor-proto/batch.mjs</div>
+  </div>
+
+  <div class="panel">
+    <strong>O que observar no relatório <code>extract-report.json</code></strong>
+    <ul>
+      <li><code>nodes</code> — retângulos, losangos, elipses do fluxo (comentários órfãos removidos)</li>
+      <li><code>edges</code> — sequência conectada; múltiplos finais são OK</li>
+      <li><code>warnings</code> — ruído filtrado, fallback futuro para visão</li>
+      <li>Labels vazios em condições — aceitos (fidelidade &gt; BPM)</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <strong>Resultado sintético (referência)</strong>
+    <pre id="sample">Carregando...</pre>
+  </div>
+
+  <script>
+    fetch("./extract-report.json")
+      .then((r) => r.ok ? r.json() : null)
+      .then((data) => {
+        document.getElementById("sample").textContent = data
+          ? JSON.stringify(data, null, 2)
+          : "Execute run.mjs primeiro para gerar extract-report.json";
+      })
+      .catch(() => {
+        document.getElementById("sample").textContent =
+          "Execute: npx tsx .planning/spikes/003-pdf-vector-extractor-proto/run.mjs";
+      });
+  </script>
+</body>
+</html>

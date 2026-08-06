@@ -1,0 +1,258 @@
+{
+  "ok": true,
+  "ms": 12585,
+  "nodes": 13,
+  "edges": 14,
+  "sampleLabels": [
+    "Account Plan",
+    "Consulta sobre informações do cliente",
+    "Plano de Ação",
+    "Aprovação Plano de Ação",
+    "Montar Ações",
+    "Objetivos do TI",
+    "Objetivos do Negócio",
+    "Aprovar Plano de Ação",
+    "Manter Plano",
+    "VERIFICAR TRANSAÇÕES E INTERAÇÕES",
+    "Account Review",
+    "Consulting",
+    "Meeting"
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "label": "Account Plan",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 68,
+          "y": 292,
+          "width": 116,
+          "height": 116
+        }
+      },
+      {
+        "id": "n2",
+        "label": "Consulta sobre informações do cliente",
+        "shape": "rhombus",
+        "bbox": {
+          "x": 184,
+          "y": 340,
+          "width": 160,
+          "height": 80
+        }
+      },
+      {
+        "id": "n3",
+        "label": "Plano de Ação",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 344,
+          "y": 292,
+          "width": 116,
+          "height": 116
+        }
+      },
+      {
+        "id": "n4",
+        "label": "Aprovação Plano de Ação",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 504,
+          "y": 340,
+          "width": 160,
+          "height": 80
+        }
+      },
+      {
+        "id": "n5",
+        "label": "Montar Ações",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 664,
+          "y": 292,
+          "width": 160,
+          "height": 160
+        }
+      },
+      {
+        "id": "n6",
+        "label": "Objetivos do TI",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 824,
+          "y": 292,
+          "width": 160,
+          "height": 80
+        }
+      },
+      {
+        "id": "n7",
+        "label": "Objetivos do Negócio",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 824,
+          "y": 452,
+          "width": 160,
+          "height": 80
+        }
+      },
+      {
+        "id": "n8",
+        "label": "Aprovar Plano de Ação",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 984,
+          "y": 340,
+          "width": 160,
+          "height": 80
+        }
+      },
+      {
+        "id": "n9",
+        "label": "Manter Plano",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1144,
+          "y": 292,
+          "width": 160,
+          "height": 160
+        }
+      },
+      {
+        "id": "n10",
+        "label": "VERIFICAR TRANSAÇÕES E INTERAÇÕES",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1304,
+          "y": 340,
+          "width": 160,
+          "height": 80
+        }
+      },
+      {
+        "id": "n11",
+        "label": "Account Review",
+        "shape": "rectangle",
+        "bbox": {
+          "x": 1464,
+          "y": 292,
+          "width": 160,
+          "height": 160
+        }
+      },
+      {
+        "id": "n12",
+        "label": "Consulting",
+        "shape": "ellipse",
+        "bbox": {
+          "x": 1624,
+          "y": 292,
+          "width": 116,
+          "height": 116
+        }
+      },
+      {
+        "id": "n13",
+        "label": "Meeting",
+        "shape": "rhombus",
+        "bbox": {
+          "x": 1740,
+          "y": 340,
+          "width": 160,
+          "height": 80
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "source": "n1",
+        "target": "n2",
+        "style": "solid"
+      },
+      {
+        "id": "e2",
+        "source": "n2",
+        "target": "n3",
+        "label": "Sim",
+        "style": "solid"
+      },
+      {
+        "id": "e3",
+        "source": "n2",
+        "target": "n4",
+        "label": "Não",
+        "style": "solid"
+      },
+      {
+        "id": "e4",
+        "source": "n3",
+        "target": "n5",
+        "style": "solid"
+      },
+      {
+        "id": "e5",
+        "source": "n4",
+        "target": "n5",
+        "style": "solid"
+      },
+      {
+        "id": "e6",
+        "source": "n5",
+        "target": "n6",
+        "style": "solid"
+      },
+      {
+        "id": "e7",
+        "source": "n5",
+        "target": "n7",
+        "style": "solid"
+      },
+      {
+        "id": "e8",
+        "source": "n6",
+        "target": "n8",
+        "style": "solid"
+      },
+      {
+        "id": "e9",
+        "source": "n7",
+        "target": "n8",
+        "style": "solid"
+      },
+      {
+        "id": "e10",
+        "source": "n8",
+        "target": "n9",
+        "style": "solid"
+      },
+      {
+        "id": "e11",
+        "source": "n9",
+        "target": "n10",
+        "style": "solid"
+      },
+      {
+        "id": "e12",
+        "source": "n10",
+        "target": "n11",
+        "style": "solid"
+      },
+      {
+        "id": "e13",
+        "source": "n11",
+        "target": "n12",
+        "style": "solid"
+      },
+      {
+        "id": "e14",
+        "source": "n12",
+        "target": "n13",
+        "style": "solid"
+      }
+    ],
+    "method": "vision",
+    "warnings": []
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "easypanel-mcp": {
+      "command": "npx",
+      "args": ["-y", "easypanel-mcp-server"],
+      "envFile": "${workspaceFolder}/.cursor/deploy/easypanel-mcp.env"
+    }
+  }
+}

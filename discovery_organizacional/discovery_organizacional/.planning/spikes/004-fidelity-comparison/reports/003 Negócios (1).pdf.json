@@ -1,0 +1,694 @@
+{
+  "file": "003 Negócios (1).pdf",
+  "context": {
+    "flowTexts": 188,
+    "rawShapes": 48,
+    "rawLines": 34,
+    "expectedNodes": 47
+  },
+  "strategies": [
+    {
+      "id": "rect19-only",
+      "name": "A: rect19 (baseline spike 003)",
+      "ok": true,
+      "ms": 202,
+      "score": 0.07,
+      "metrics": {
+        "strategy": "rect19-only",
+        "nodes": 2,
+        "edges": 1,
+        "labeledNodes": 2,
+        "labelCoverage": 0,
+        "rawShapes": 48,
+        "rawLines": 34,
+        "flowTextRuns": 188,
+        "edgeLineRatio": 0.03
+      },
+      "topologyOk": true,
+      "topologyWarnings": 0,
+      "sampleLabels": [
+        "Fluxo de",
+        "Documento Interno"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "shape-0",
+            "label": "Fluxo de",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 0,
+              "y": -60.26750000000001,
+              "width": 757.79688,
+              "height": 242.1875
+            }
+          },
+          {
+            "id": "shape-1",
+            "label": "Documento Interno",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 0,
+              "y": -2029.08,
+              "width": 6918.0015,
+              "height": 2211
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge-0",
+            "source": "shape-0",
+            "target": "shape-1"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Ruído filtrado: 11 nó(s) órfão(s) removido(s)."
+        ]
+      }
+    },
+    {
+      "id": "bezier-ctm",
+      "name": "B: bezier + CTM",
+      "ok": true,
+      "ms": 209,
+      "score": 0.53,
+      "metrics": {
+        "strategy": "bezier-ctm",
+        "nodes": 18,
+        "edges": 25,
+        "labeledNodes": 13,
+        "labelCoverage": 0.14,
+        "rawShapes": 48,
+        "rawLines": 34,
+        "flowTextRuns": 188,
+        "edgeLineRatio": 0.74
+      },
+      "topologyOk": true,
+      "topologyWarnings": 6,
+      "sampleLabels": [
+        "Objetivo Área de Negócio",
+        "Viabilidade e Solução para a Oportunidade",
+        "Account Plan por objetivo de negócio",
+        "Account Review",
+        "Objetivo Área de TI",
+        "(vazio)",
+        "John Wooden \"O sucesso nos negócios não é apenas sobre criar um plano; é sobre adaptá- lo e revisá- lo através de dados com qualidade e à medida que as circunstâncias mudam.\"",
+        "Peter Drucker \"Uma boa proposta de negócios é aquela que resolve um problema, atende a uma necessidade ou cria valor para os clientes.\" Steve Jobs \"A clareza e a simplicidade são as melhores amigas de uma proposta de negócios persuasiva.\" Theodore Levitt \"Uma proposta de negócios e caz não apenas vende um produto ou serviço, mas também vende uma solução para um problema.\""
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "n-2",
+            "label": "Objetivo Área de Negócio",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 146.71682508679868,
+              "y": 100.99924379169799,
+              "width": 16.845580415741466,
+              "height": 5.838298787363243
+            }
+          },
+          {
+            "id": "n-3",
+            "label": "Viabilidade e Solução para a Oportunidade",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 314.8068900830457,
+              "y": 87.6820571465808,
+              "width": 18.488453385281957,
+              "height": 5.838298787363243
+            }
+          },
+          {
+            "id": "n-4",
+            "label": "Account Plan por objetivo de negócio",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 210.5889320254608,
+              "y": 87.6820571465808,
+              "width": 16.845580415741466,
+              "height": 5.838298787363243
+            }
+          },
+          {
+            "id": "n-5",
+            "label": "Account Review",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 405.41614310766,
+              "y": 87.6820571465808,
+              "width": 18.488453385281957,
+              "height": 5.838298787363243
+            }
+          },
+          {
+            "id": "n-6",
+            "label": "Objetivo Área de TI",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 146.71682508679868,
+              "y": 75.6613744474426,
+              "width": 16.845580415741466,
+              "height": 5.838298787363243
+            }
+          },
+          {
+            "id": "n-7",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 438.0655223306945,
+              "y": 88.0730025617147,
+              "width": 7.747831054990229,
+              "height": 5.214235246373704
+            }
+          },
+          {
+            "id": "n-12",
+            "label": "John Wooden \"O sucesso nos negócios não é apenas sobre criar um plano; é sobre adaptá- lo e revisá- lo através de dados com qualidade e à medida que as circunstâncias mudam.\"",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 405.416095107662,
+              "y": 95.393588025267,
+              "width": 32.08716881721915,
+              "height": 5.629140245452476
+            }
+          },
+          {
+            "id": "n-13",
+            "label": "Peter Drucker \"Uma boa proposta de negócios é aquela que resolve um problema, atende a uma necessidade ou cria valor para os clientes.\" Steve Jobs \"A clareza e a simplicidade são as melhores amigas de uma proposta de negócios persuasiva.\" Theodore Levitt \"Uma proposta de negócios e caz não apenas vende um produto ou serviço, mas também vende uma solução para um problema.\"",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 364.0875736296838,
+              "y": 95.393588025267,
+              "width": 34.35244371406469,
+              "height": 15.480135674994315
+            }
+          },
+          {
+            "id": "n-18",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 343.2251078823786,
+              "y": 88.0805025614022,
+              "width": 7.747831054990229,
+              "height": 5.214235246373704
+            }
+          },
+          {
+            "id": "n-19",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 39.38617894233452,
+              "y": 86.38680583197291,
+              "width": 7.747831054990243,
+              "height": 5.214235246373704
+            }
+          },
+          {
+            "id": "n-20",
+            "label": "Prospecção",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 58.41815756591,
+              "y": 101.6587229642197,
+              "width": 8.552278229675274,
+              "height": 8.543365913556315
+            }
+          },
+          {
+            "id": "n-21",
+            "label": "Relacioname nto",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 114.7657560180933,
+              "y": 85.1040564539975,
+              "width": 8.552278229675267,
+              "height": 8.543365913556315
+            }
+          },
+          {
+            "id": "n-22",
+            "label": "prospecção institucional",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 277.3643428431519,
+              "y": 60.92029666165419,
+              "width": 8.552278229675267,
+              "height": 8.543365913556315
+            }
+          },
+          {
+            "id": "n-23",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 251.5205309034028,
+              "y": 87.9081273685845,
+              "width": 7.747831054990229,
+              "height": 5.214235246373704
+            }
+          },
+          {
+            "id": "n-24",
+            "label": "prospecção técnica",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 277.3643428431519,
+              "y": 73.6004705333136,
+              "width": 8.552278229675267,
+              "height": 8.543365913556315
+            }
+          },
+          {
+            "id": "n-25",
+            "label": "entendimento oportunidade",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 277.3643428431519,
+              "y": 86.2956348043484,
+              "width": 8.552278229675267,
+              "height": 8.543365913556315
+            }
+          },
+          {
+            "id": "n-28",
+            "label": "",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 90.42985441551461,
+              "y": 86.76901301604761,
+              "width": 7.747831054990257,
+              "height": 5.214235246373704
+            }
+          },
+          {
+            "id": "n-29",
+            "label": "Ações de Plano de Conta",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 85.8830172215408,
+              "y": 70.6777338550943,
+              "width": 16.845580415741466,
+              "height": 5.838298787363243
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e-0",
+            "source": "n-2",
+            "target": "n-4"
+          },
+          {
+            "id": "e-1",
+            "source": "n-12",
+            "target": "n-13"
+          },
+          {
+            "id": "e-2",
+            "source": "n-6",
+            "target": "n-4"
+          },
+          {
+            "id": "e-3",
+            "source": "n-5",
+            "target": "n-7"
+          },
+          {
+            "id": "e-4",
+            "source": "n-7",
+            "target": "n-4"
+          },
+          {
+            "id": "e-5",
+            "source": "n-7",
+            "target": "n-21"
+          },
+          {
+            "id": "e-6",
+            "source": "n-21",
+            "target": "n-2"
+          },
+          {
+            "id": "e-7",
+            "source": "n-21",
+            "target": "n-6"
+          },
+          {
+            "id": "e-8",
+            "source": "n-3",
+            "target": "n-18"
+          },
+          {
+            "id": "e-9",
+            "source": "n-18",
+            "target": "n-13"
+          },
+          {
+            "id": "e-10",
+            "source": "n-4",
+            "target": "n-23"
+          },
+          {
+            "id": "e-11",
+            "source": "n-18",
+            "target": "n-4"
+          },
+          {
+            "id": "e-12",
+            "source": "n-19",
+            "target": "n-28"
+          },
+          {
+            "id": "e-13",
+            "source": "n-19",
+            "target": "n-20"
+          },
+          {
+            "id": "e-14",
+            "source": "n-20",
+            "target": "n-28"
+          },
+          {
+            "id": "e-15",
+            "source": "n-22",
+            "target": "n-18"
+          },
+          {
+            "id": "e-16",
+            "source": "n-23",
+            "target": "n-22"
+          },
+          {
+            "id": "e-17",
+            "source": "n-23",
+            "target": "n-24"
+          },
+          {
+            "id": "e-18",
+            "source": "n-24",
+            "target": "n-18"
+          },
+          {
+            "id": "e-19",
+            "source": "n-23",
+            "target": "n-25"
+          },
+          {
+            "id": "e-20",
+            "source": "n-25",
+            "target": "n-3"
+          },
+          {
+            "id": "e-21",
+            "source": "n-13",
+            "target": "n-5"
+          },
+          {
+            "id": "e-22",
+            "source": "n-28",
+            "target": "n-21"
+          },
+          {
+            "id": "e-23",
+            "source": "n-28",
+            "target": "n-29"
+          },
+          {
+            "id": "e-24",
+            "source": "n-29",
+            "target": "n-23"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 13 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "text-cluster",
+      "name": "C: text-cluster",
+      "ok": true,
+      "ms": 182,
+      "score": 0.01,
+      "metrics": {
+        "strategy": "text-cluster",
+        "nodes": 1,
+        "edges": 0,
+        "labeledNodes": 1,
+        "labelCoverage": 0.01,
+        "rawShapes": 48,
+        "rawLines": 34,
+        "flowTextRuns": 188,
+        "edgeLineRatio": 0
+      },
+      "topologyOk": true,
+      "topologyWarnings": 1,
+      "sampleLabels": [
+        "[Negócios]_Account Plan e Customer Insight"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "tc-0",
+            "label": "[Negócios]_Account Plan e Customer Insight",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 164.72347768618812,
+              "y": 2.879694839179365,
+              "width": 80.56746394866394,
+              "height": 20
+            }
+          }
+        ],
+        "edges": [],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 1 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "geo-text",
+      "name": "D: geo + text híbrido",
+      "ok": true,
+      "ms": 182,
+      "score": 0.42,
+      "metrics": {
+        "strategy": "geo-text",
+        "nodes": 10,
+        "edges": 12,
+        "labeledNodes": 10,
+        "labelCoverage": 0.03,
+        "rawShapes": 48,
+        "rawLines": 34,
+        "flowTextRuns": 188,
+        "edgeLineRatio": 0.35
+      },
+      "topologyOk": true,
+      "topologyWarnings": 1,
+      "sampleLabels": [
+        "Objetivo Área de Negócio",
+        "Account Review",
+        "Objetivo Área de TI",
+        "Relacioname nto",
+        "Ações de Plano de Conta",
+        "por objetivo de negócio",
+        "Crosselling",
+        "Contas Existentes"
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "g-2",
+            "label": "Objetivo Área de Negócio",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 146.71682508679868,
+              "y": 100.99924379169799,
+              "width": 16.845580415741466,
+              "height": 5.838298787363243
+            }
+          },
+          {
+            "id": "g-5",
+            "label": "Account Review",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 405.41614310766,
+              "y": 87.6820571465808,
+              "width": 18.488453385281957,
+              "height": 5.838298787363243
+            }
+          },
+          {
+            "id": "g-6",
+            "label": "Objetivo Área de TI",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 146.71682508679868,
+              "y": 75.6613744474426,
+              "width": 16.845580415741466,
+              "height": 5.838298787363243
+            }
+          },
+          {
+            "id": "g-21",
+            "label": "Relacioname nto",
+            "shape": "ellipse",
+            "bbox": {
+              "x": 114.7657560180933,
+              "y": 85.1040564539975,
+              "width": 8.552278229675267,
+              "height": 8.543365913556315
+            }
+          },
+          {
+            "id": "g-29",
+            "label": "Ações de Plano de Conta",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 85.8830172215408,
+              "y": 70.6777338550943,
+              "width": 16.845580415741466,
+              "height": 5.838298787363243
+            }
+          },
+          {
+            "id": "x-47",
+            "label": "por objetivo de negócio",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 208.69471714281974,
+              "y": 89.78663944595654,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-83",
+            "label": "Crosselling",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 434.96993858298515,
+              "y": 75.01320754951621,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-122",
+            "label": "Contas Existentes",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 47.44557410083433,
+              "y": 71.31431570363672,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-123",
+            "label": "Clientes não existentes",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 39.36063305436938,
+              "y": 103.43633196521931,
+              "width": 40,
+              "height": 14
+            }
+          },
+          {
+            "id": "x-124",
+            "label": "Quali",
+            "shape": "rectangle",
+            "bbox": {
+              "x": 86.85271141447019,
+              "y": 93.31250570879543,
+              "width": 40,
+              "height": 14
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e-5",
+            "source": "g-2",
+            "target": "x-47"
+          },
+          {
+            "id": "e-8",
+            "source": "g-6",
+            "target": "x-47"
+          },
+          {
+            "id": "e-9",
+            "source": "g-5",
+            "target": "x-83"
+          },
+          {
+            "id": "e-11",
+            "source": "x-83",
+            "target": "g-21"
+          },
+          {
+            "id": "e-12",
+            "source": "g-21",
+            "target": "g-2"
+          },
+          {
+            "id": "e-13",
+            "source": "g-21",
+            "target": "g-6"
+          },
+          {
+            "id": "e-18",
+            "source": "x-122",
+            "target": "x-124"
+          },
+          {
+            "id": "e-19",
+            "source": "x-122",
+            "target": "x-123"
+          },
+          {
+            "id": "e-20",
+            "source": "x-123",
+            "target": "x-124"
+          },
+          {
+            "id": "e-27",
+            "source": "x-124",
+            "target": "g-21"
+          },
+          {
+            "id": "e-28",
+            "source": "x-124",
+            "target": "g-29"
+          },
+          {
+            "id": "e-29",
+            "source": "g-29",
+            "target": "x-47"
+          }
+        ],
+        "method": "svg-parser",
+        "warnings": [
+          "Filtrados 148 nó(s) órfão(s)"
+        ]
+      }
+    },
+    {
+      "id": "vision",
+      "ok": false,
+      "error": "The API version \"5.6.205\" does not match the Worker version \"4.10.38\".",
+      "ms": 3
+    }
+  ]
+}

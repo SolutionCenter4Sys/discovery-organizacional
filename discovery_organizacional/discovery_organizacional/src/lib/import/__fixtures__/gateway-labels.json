@@ -1,0 +1,41 @@
+{
+  "zeroLabels": {
+    "nodes": [
+      { "id": "start", "label": "Início", "shape": "ellipse", "bbox": { "x": 0, "y": 0, "width": 80, "height": 80 } },
+      { "id": "gw", "label": "Aprovado?", "shape": "rhombus", "bbox": { "x": 200, "y": 0, "width": 160, "height": 100 } },
+      { "id": "yes", "label": "Sim path", "shape": "rectangle", "bbox": { "x": 500, "y": -50, "width": 140, "height": 50 } },
+      { "id": "no", "label": "Não path", "shape": "rectangle", "bbox": { "x": 500, "y": 100, "width": 140, "height": 50 } }
+    ],
+    "edges": [
+      { "id": "e1", "source": "start", "target": "gw" },
+      { "id": "e2", "source": "gw", "target": "yes" },
+      { "id": "e3", "source": "gw", "target": "no" }
+    ]
+  },
+  "oneLabel": {
+    "nodes": [
+      { "id": "start", "label": "Início", "shape": "ellipse", "bbox": { "x": 0, "y": 0, "width": 80, "height": 80 } },
+      { "id": "gw", "label": "Aprovado?", "shape": "rhombus", "bbox": { "x": 200, "y": 0, "width": 160, "height": 100 } },
+      { "id": "yes", "label": "Sim path", "shape": "rectangle", "bbox": { "x": 500, "y": -50, "width": 140, "height": 50 } },
+      { "id": "no", "label": "Não path", "shape": "rectangle", "bbox": { "x": 500, "y": 100, "width": 140, "height": 50 } }
+    ],
+    "edges": [
+      { "id": "e1", "source": "start", "target": "gw" },
+      { "id": "e2", "source": "gw", "target": "yes", "label": "Sim" },
+      { "id": "e3", "source": "gw", "target": "no" }
+    ]
+  },
+  "twoLabels": {
+    "nodes": [
+      { "id": "start", "label": "Início", "shape": "ellipse", "bbox": { "x": 0, "y": 0, "width": 80, "height": 80 } },
+      { "id": "gw", "label": "Aprovado?", "shape": "rhombus", "bbox": { "x": 200, "y": 0, "width": 160, "height": 100 } },
+      { "id": "yes", "label": "Sim path", "shape": "rectangle", "bbox": { "x": 500, "y": -50, "width": 140, "height": 50 } },
+      { "id": "no", "label": "Não path", "shape": "rectangle", "bbox": { "x": 500, "y": 100, "width": 140, "height": 50 } }
+    ],
+    "edges": [
+      { "id": "e1", "source": "start", "target": "gw" },
+      { "id": "e2", "source": "gw", "target": "yes", "label": "Sim" },
+      { "id": "e3", "source": "gw", "target": "no", "label": "Não" }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+---
+description: Contexto das Route Handlers e contratos HTTP
+globs: src/app/api/**/route.ts
+alwaysApply: false
+---
+
+# API — Orchestra
+
+Docs: **`.cursor/docs/api/`** · Client wrapper: **`.cursor/docs/client/supabase-queries.md`**
+
+## Padrão handler
+
+1. `requireAuth(req, { roles })` — exceto rotas públicas no proxy
+2. Parse body / FormData
+3. Delegar `src/lib/db/*` ou `src/lib/agents/*`
+4. `NextResponse.json` — erros PT, status tipados
+
+## Rotas públicas (proxy)
+
+`GET/POST/DELETE /api/auth/session` · `GET /api/campaigns/by-slug/*` · `POST /api/processes` · `GET /api/miro/auth/callback`
+
+## Runtime
+
+`export const runtime = "nodejs"` quando DB, crypto, PDF, OAuth ou OpenAI.
+
+## RBAC
+
+- `admin`, `analista` — operação ORG
+- `respondente` — + `assertProcessAccess` por processo

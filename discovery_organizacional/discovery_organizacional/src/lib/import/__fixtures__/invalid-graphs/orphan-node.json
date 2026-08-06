@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    { "id": "start", "label": "Início", "shape": "ellipse" },
+    { "id": "orphan", "label": "Isolado", "shape": "rectangle" },
+    { "id": "end", "label": "Fim", "shape": "ellipse" }
+  ],
+  "edges": [
+    { "id": "e1", "source": "start", "target": "end" }
+  ],
+  "method": "mock"
+}

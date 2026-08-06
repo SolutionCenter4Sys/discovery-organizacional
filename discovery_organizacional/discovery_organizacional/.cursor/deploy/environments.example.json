@@ -1,0 +1,18 @@
+{
+  "hml": {
+    "branch": "dev",
+    "webhookUrl": "COLE_AQUI",
+    "appUrl": "https://discovery.organizacional.dev.gvpi7k.easypanel.host/",
+    "appEnv": "HML",
+    "panelProject": "automacoes_inteligentes",
+    "panelService": "discovery_organizacional_dev"
+  },
+  "prd": {
+    "branch": "main",
+    "webhookUrl": "COLE_AQUI",
+    "appUrl": "https://discovery-organizacional.gvpi7k.easypanel.host/",
+    "appEnv": "PRD",
+    "panelProject": "automacoes_inteligentes",
+    "panelService": "discovery_organizacional"
+  }
+}
